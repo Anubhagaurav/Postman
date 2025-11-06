@@ -1,0 +1,185 @@
+{
+  "info": {
+    "_postman_id": "90d68b26-4ae0-4fe1-b0a9-4a8583737df4",
+    "name": "binance API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "20192970"
+  },
+  "item": [
+    {
+      "name": "create-user",
+      "id": "e3dc6d46-41ad-4023-b61a-f9735c16ced1",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Signature",
+            "value": "30a4e372d43b6963d7065911173fb3d168b9d6a09a01f1695c516bb96e24d34d",
+            "type": "text",
+            "disabled": true
+          },
+          {
+            "key": "User-Agent",
+            "value": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/137.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/137.36",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"mobile_number\":\"9162291198\",\"declaration\":[\"accepted\"],\"recaptcha_code\":\"03AFcWeA4RXkvVleIQPF6hfSJG6FdOczRT4rNCpECxPaoMR3xbZHTZpQNot3qvwMFD68LXepHHf_Pt-L43oRAHSWW5Dwhrn6gsimmSTkzb4nkj22unFaLwyMhDASLTBVXRJuH6gnmYN81jGdpYOAMkPcHKHW5sFHrYkZ8iMo205Q0ylJ-TJskbNup2lNJGv37XsE0_AU9qQ8LgGEja82nVu6sbBxqIeCWj9Kfop7VtdzQ_VTmRV87S1O9A1rjfliUnLiJaah_MfwF9QuKmz-qC9-YYTvTbYGKFgRY5iblFX9NZuA4P-rvZg4dmBJi4Eze6TEM9WQc-qPhJlpkCae6oVxeqxSHGvG-XxGnWhz6d0rJKa-WBqkeVF0rff5yCwsS2hnSqePI3a5SNujs9L19CyMzMRxrD2419mlq5_dSk-YqKidLrE1G7qGzkiuukmNUl43wnW0cviFGn2wK70k-5Bi3_evQp16SsiJLKfhrZDUVNYhUenDk6T30mwPupepoo4BdwfKK1T1YE8FUxG9bpb2m_5SeONCUwD-8xtMKTqFwCHFSiYofYrKj4a2kiN5hFpnzqIyZ2TO-04hkib5LY_st1mLem7G1NdgIK8cJYVvOu_gg19GoJBJ_dAvuz3TnTDKDaTBBHR5Vgr9zHf5F1NjG3LEjPF9zfSEEULRjNFUfF3CLd05uSIcIpiPEe9Co6l5Vpb9S_t1k773ykMmIJNI1l6wtw2W9z2y9xJlzu8ShURVoz6zFTp032O67zF-HSbGGEcX6gbTBEpyGfKv_QURf-BOc-L1SAlgyFFrHKw6S8L-lUSWwt7QpPWZE0BaCyN7ecqz1ZwxCyrmsrOgw1Q_IjDoGyqxvTiHz3YWMFQL_OeHszCEZc8InyrzA_3q74FhQwuGGFeLCPAcMRp23LmaII05N-nqDOpsJ7_C4Rv8bURvdOOagYDWjlh4EjqySP_qM1G6HwJSskEJ71NLs4tIrdSmA-LQIKFL2N61fna9kvpp5QZLB5jlIZ8SP0v8QFapcx18Dqp91fCuCQWJCnJqCQBC6tZgUYi_bFnC80h2mUfxleRA3yaVvsohIIdLJRj90gJhmD1xXpetndB7SyjQr-UZTKLTHoUvtlNVkZh3CfeIrqG_XjfskqFUUMylbUnbnXBaBDTT_xyxXiRZ5iX3X95BGDplbO9cNtlADwr-5YzinY-gm_OSizXpklQ1_FvRNru36A-NX2WQf5HrbO4ARexsVBkKT27OdYq_sJ6dENJ2ddJrDTVLvpAQBwTFLLFZByPCwRDMljBGPABheHDJK2nb3CJHvMJQKfGKZa7QSWZQA8ukehynqBMHhX2GRDb5eJDaeCvpdntF3xhEFjyfWMEF70OOe32r7wqGSC0PH9pSQCUlsrCkmI_4In1fUYeLJa9S2Tt2QEjobimLvyzQxxf8PfmEL0klMIzv5-8HZzvVgWqn6IDX1asd3nfLeJRD10dlF0GcFsAEReUHSF7ngEyj3yjPPXWWekJGyav4-s-u8jf87T2hX0n58YO0VvfzI2qly_KzZYhPcgQujWhbdwslVqay5jqdLGfNLfWjEt3k6IZJRyDmQebKx-C1bQu37h4RUiY7K03e-FVgx057engggbLvFWYZs874cl1S5FJid3m1G-cBWvRVKKQsXS9gwKzZRruQBG05kGKXUK-WL4WliDDZacM-C-oIGvs-ULRhIvDRxGYQQ6LtZ2EqpQwDfyPYIoY3Te1-xCVmN4o14xcHnBnX5Yh1Q7AfzbQj2pacnIYoRdODv0L3kYg4jMzUtTt2NqMwfzwLgYlzlx31plAOafyVm6chav_eJJMXy_KYxz5OLT3KWhkk_8FES8wsSDtGVK6tIvB9TxTu55JUWWs9SEYRSsJeLiIJMJmntWoTInw8jxnnYNODh1WJV3wGP1EK8UmX-1egMba_5TgQGij9hNKxW1qbaRwDgWyuQeP8V4snDQHkfCB9iuZvOzM1LRXCdsdPT_\",\"order_number\":\"22713154636212162560\",\"hash\":\"5cffbfc81db080cc99ddd2a0ee331082\"}"
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/binance/create-user",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "binance",
+            "create-user"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "create-order",
+      "id": "db1690b0-a8c1-4d9e-a18a-2d0d6b4744ee",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vbG9jYWxob3N0OjgwMDAvYXBpL2JpbmFuY2UvY3JlYXRlLXVzZXIiLCJpYXQiOjE3MzI2MTQ1MDQsImV4cCI6MTczMjYxODEwNCwibmJmIjoxNzMyNjE0NTA0LCJqdGkiOiJrZ0dyYkhpU1o0MTVSbFp3Iiwic3ViIjoiMTM1IiwicHJ2IjoiODdlMGFmMWVmOWZkMTU4MTJmZGVjOTcxNTNhMTRlMGIwNDc1NDZhYSIsImluIjoiN2ExNTNlYWI4MGQzMTJmZjlhZTM3NWU3NGM1NzdmYTA2ZDEzNDk0MDdiOWJlZjVhYzA1OWYyOWE4NjFmZmNlZSIsImJpbmFuY2VfYXBpIjoxfQ.WklYfH7-_laOPxakdLVX67T7zaAyyJk1Z6R7263peR8",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Signature",
+            "value": "2f6c85434902a8d1b5d37bb512d65dced45c6f0d063b3bf3dc8e151864922bb9",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "order_number",
+              "value": "22690322657644232704",
+              "type": "text"
+            },
+            {
+              "key": "hash",
+              "value": "220db09fc724411d001d8e02e5ac4e7d",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/binance/create-order",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "binance",
+            "create-order"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "check-order",
+      "id": "e8598a04-f5d1-47e1-9860-1be14f40d566",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Signature",
+            "value": "b8ddf30f4cec11348657ed60f6d08df4259a57b70e5776b3ab69f221a69c93cb",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "order_number",
+              "value": "22712788353472528384",
+              "type": "text"
+            },
+            {
+              "key": "hash",
+              "value": "b45505bf94e6b35f9788d7623faa9f7f",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/binance/check-order",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "binance",
+            "check-order"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "order-status",
+      "id": "561fa270-49ed-418b-a81d-376d6866867f",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vbG9jYWxob3N0OjgwMDAvYXBpL2JpbmFuY2UvY3JlYXRlLXVzZXIiLCJpYXQiOjE3MzMzMTU1NTMsImV4cCI6MTczMzMxOTE1MywibmJmIjoxNzMzMzE1NTUzLCJqdGkiOiJFNGFHV1VkeENoSDczZE8yIiwic3ViIjoiMTE0ODY0NSIsInBydiI6Ijg3ZTBhZjFlZjlmZDE1ODEyZmRlYzk3MTUzYTE0ZTBiMDQ3NTQ2YWEiLCJpbiI6IjdhMTUzZWFiODBkMzEyZmY5YWUzNzVlNzRjNTc3ZmEwNmQxMzQ5NDA3YjliZWY1YWMwNTlmMjlhODYxZmZjZWUiLCJiaW5hbmNlX2FwaSI6MX0.wV8XXIqrlAd397ydeR3zmgz_QSbdwdhv0mldojOMpkE",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Signature",
+            "value": "b8ddf30f4cec11348657ed60f6d08df4259a57b70e5776b3ab69f221a69c93cb",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "order_number",
+              "value": "22712788353472528384",
+              "type": "text"
+            },
+            {
+              "key": "hash",
+              "value": "b45505bf94e6b35f9788d7623faa9f7f",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/binance/order-status",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "binance",
+            "order-status"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

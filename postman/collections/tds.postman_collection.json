@@ -1,0 +1,320 @@
+{
+  "info": {
+    "_postman_id": "0d06b14e-7004-40b0-89ee-f869fd3dde51",
+    "name": "tds",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "20192970"
+  },
+  "item": [
+    {
+      "name": "{{WebAppUrl}}api/tds/edit",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "id": "e932d93b-477b-4401-a26e-f37d081dad6e",
+            "exec": [
+              "tests[\"Content-Type is present\"] = postman.getResponseHeader(\"Content-Type\");",
+              "",
+              "tests[\"Status code is 200\"] = responseCode.code === 200;",
+              "",
+              ""
+            ],
+            "type": "text/javascript"
+          }
+        }
+      ],
+      "id": "fc4a78ac-20f2-44bf-9dfa-6e2b574d0de2",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer{{token}}"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "tds",
+              "value": "5",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/tds/edit",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "tds",
+            "edit"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{WebAppUrl}}api/tds/declarations",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "id": "b3eec07e-52b9-4144-8421-3fcf4d02646a",
+            "exec": [
+              "tests[\"Content-Type is present\"] = postman.getResponseHeader(\"Content-Type\");",
+              "",
+              "tests[\"Status code is 200\"] = responseCode.code === 200;",
+              "",
+              ""
+            ],
+            "type": "text/javascript"
+          }
+        }
+      ],
+      "id": "f720e8c5-9e06-49ef-9668-90ea063167d8",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer{{token}}"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": []
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/tds/declarations",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "tds",
+            "declarations"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{WebAppUrl}}api/tds/get",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "id": "8ab80812-9ced-47e1-bfae-619940b8d7f5",
+            "exec": [
+              "tests[\"Content-Type is present\"] = postman.getResponseHeader(\"Content-Type\");",
+              "",
+              "tests[\"Status code is 200\"] = responseCode.code === 200;",
+              "",
+              ""
+            ],
+            "type": "text/javascript"
+          }
+        }
+      ],
+      "id": "5410c8d4-1f6e-45d6-8a0e-ef4479d11550",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer{{token}}"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": []
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/tds/get",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "tds",
+            "get"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "api/trades/IN/btc_usdt",
+      "id": "47d35a50-8bb5-43ff-97ce-b5b777cee22d",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": []
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/trades/IN/btc_usdt",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "trades",
+            "IN",
+            "btc_usdt"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "id": "7807a904-18d2-4226-8c65-753e9a9dda08",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": []
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/sub-broker/get-users",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "sub-broker",
+            "get-users"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "INR Volume",
+      "id": "b45f2105-e02d-4672-9fe2-1e42ebba8a85",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/v1/asset/marketdatawitharray",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "v1",
+            "asset",
+            "marketdatawitharray"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "OPENORDERS",
+      "id": "b359811b-6b68-439b-a6f5-82fed279a7a6",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/exchange/open-orders-with-sort/INR/BTC",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "exchange",
+            "open-orders-with-sort",
+            "INR",
+            "BTC"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New request",
+      "id": "44b0c316-2fdf-43fd-ab56-bcf371092e53",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/exchange/orders/open/ALL/ALL",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "exchange",
+            "orders",
+            "open",
+            "ALL",
+            "ALL"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

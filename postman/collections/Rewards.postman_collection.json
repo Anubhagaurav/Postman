@@ -1,0 +1,275 @@
+{
+  "info": {
+    "_postman_id": "12b816f3-86be-49c0-83c6-1e91cf3f0f00",
+    "name": "Rewards",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "20192970"
+  },
+  "item": [
+    {
+      "name": "Rewards types",
+      "id": "cf3e781a-9647-40d7-8c74-e2df8c47da36",
+      "protocolProfileBehavior": {
+        "disabledSystemHeaders": {}
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/rewards/types",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "rewards",
+            "types"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Campaings",
+      "id": "6c9f8e73-2a97-4889-96fd-8bb1965afd1d",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "reward_type_id",
+              "value": "1",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}/api/rewards/campaigns",
+          "host": [
+            "{{WebAppUrl}}"
+          ],
+          "path": [
+            "api",
+            "rewards",
+            "campaigns"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "user assigned rewards",
+      "id": "6abc2210-d71a-4de8-be97-1930f7b019f3",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": []
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}/api/rewards?page=1",
+          "host": [
+            "{{WebAppUrl}}"
+          ],
+          "path": [
+            "api",
+            "rewards"
+          ],
+          "query": [
+            {
+              "key": "page",
+              "value": "1"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "redeem card",
+      "id": "2ca9f2c6-3595-4d59-9b68-54eca37762e7",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "reward_id",
+              "value": "1480",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}/api/rewards/redeem",
+          "host": [
+            "{{WebAppUrl}}"
+          ],
+          "path": [
+            "api",
+            "rewards",
+            "redeem"
+          ],
+          "query": [
+            {
+              "key": "reward_id",
+              "value": null,
+              "disabled": true
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "latest-reward",
+      "id": "c7fba7f9-f42d-4283-ad8d-6b4b2a429c7f",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": []
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}/api/rewards/pending-reward",
+          "host": [
+            "{{WebAppUrl}}"
+          ],
+          "path": [
+            "api",
+            "rewards",
+            "pending-reward"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "earnings",
+      "id": "96621ad2-5db7-412e-a00c-4b92b64226e5",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": []
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/rewards/earnings/SCRATCH_CARD",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "rewards",
+            "earnings",
+            "SCRATCH_CARD"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "history",
+      "id": "c1547136-303a-4ea6-8452-aab61cb602fd",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/rewards/history/SCRATCH_CARD",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "rewards",
+            "history",
+            "SCRATCH_CARD"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

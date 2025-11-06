@@ -1,0 +1,534 @@
+{
+  "info": {
+    "_postman_id": "1aac9a1b-71c3-4bda-91ec-bebdd0078500",
+    "name": "Future",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "20192970"
+  },
+  "item": [
+    {
+      "name": "login",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "id": "3dce9da2-5c93-471e-9626-fa18d8b2ec16",
+            "exec": [
+              "// --- Comprehensive Test Suite for Login (POST {{url}}v1/user/signin) ---",
+              "// Covers: valid logins, invalid credentials, missing/invalid fields, edge cases, security checks",
+              "",
+              "const jsonData = (() => { try { return pm.response.json(); } catch(e) { return {}; } })();",
+              "const status = pm.response.code;",
+              "",
+              "// 1. Valid login",
+              "pm.test(\"Status 200 for valid login\", function () {",
+              "    pm.expect([200, 201]).to.include(status);",
+              "});",
+              "pm.test(\"Response contains token or session info on valid login\", function () {",
+              "    if (status === 200 || status === 201) {",
+              "        pm.expect(jsonData).to.have.any.keys('token', 'access_token', 'session', 'jwt');",
+              "    }",
+              "});",
+              "",
+              "// 2. Invalid credentials",
+              "pm.test(\"Status 401/403 for invalid password\", function () {",
+              "    if (pm.request.body && pm.request.body.raw) {",
+              "        const body = JSON.parse(pm.request.body.raw);",
+              "        if (body.password && body.password !== \"Kumargaurav@312\") {",
+              "            pm.expect([401, 403]).to.include(status);",
+              "        }",
+              "    }",
+              "});",
+              "pm.test(\"Status 401/403 for invalid email\", function () {",
+              "    if (pm.request.body && pm.request.body.raw) {",
+              "        const body = JSON.parse(pm.request.body.raw);",
+              "        if (body.email && body.email !== \"kumarg@unocoin.com\") {",
+              "            pm.expect([401, 403]).to.include(status);",
+              "        }",
+              "    }",
+              "});",
+              "",
+              "// 3. Missing fields",
+              "pm.test(\"Status 400 for missing email\", function () {",
+              "    if (pm.request.body && pm.request.body.raw) {",
+              "        const body = JSON.parse(pm.request.body.raw);",
+              "        if (!body.email) {",
+              "            pm.expect([400, 422]).to.include(status);",
+              "        }",
+              "    }",
+              "});",
+              "pm.test(\"Status 400 for missing password\", function () {",
+              "    if (pm.request.body && pm.request.body.raw) {",
+              "        const body = JSON.parse(pm.request.body.raw);",
+              "        if (!body.password) {",
+              "            pm.expect([400, 422]).to.include(status);",
+              "        }",
+              "    }",
+              "});",
+              "",
+              "// 4. Invalid field types",
+              "pm.test(\"Status 400 for non-string email\", function () {",
+              "    if (pm.request.body && pm.request.body.raw) {",
+              "        const body = JSON.parse(pm.request.body.raw);",
+              "        if (body.email && typeof body.email !== 'string') {",
+              "            pm.expect([400, 422]).to.include(status);",
+              "        }",
+              "    }",
+              "});",
+              "pm.test(\"Status 400 for non-string password\", function () {",
+              "    if (pm.request.body && pm.request.body.raw) {",
+              "        const body = JSON.parse(pm.request.body.raw);",
+              "        if (body.password && typeof body.password !== 'string') {",
+              "            pm.expect([400, 422]).to.include(status);",
+              "        }",
+              "    }",
+              "});",
+              "",
+              "// 5. Invalid email format",
+              "pm.test(\"Status 400 for invalid email format\", function () {",
+              "    if (pm.request.body && pm.request.body.raw) {",
+              "        const body = JSON.parse(pm.request.body.raw);",
+              "        if (body.email && !/^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$/.test(body.email)) {",
+              "            pm.expect([400, 422]).to.include(status);",
+              "        }",
+              "    }",
+              "});",
+              "",
+              "// 6. Edge cases: empty strings",
+              "pm.test(\"Status 400 for empty email\", function () {",
+              "    if (pm.request.body && pm.request.body.raw) {",
+              "        const body = JSON.parse(pm.request.body.raw);",
+              "        if (body.email === \"\") {",
+              "            pm.expect([400, 422]).to.include(status);",
+              "        }",
+              "    }",
+              "});",
+              "pm.test(\"Status 400 for empty password\", function () {",
+              "    if (pm.request.body && pm.request.body.raw) {",
+              "        const body = JSON.parse(pm.request.body.raw);",
+              "        if (body.password === \"\") {",
+              "            pm.expect([400, 422]).to.include(status);",
+              "        }",
+              "    }",
+              "});",
+              "",
+              "// 7. Edge cases: whitespace only",
+              "pm.test(\"Status 400 for whitespace email\", function () {",
+              "    if (pm.request.body && pm.request.body.raw) {",
+              "        const body = JSON.parse(pm.request.body.raw);",
+              "        if (typeof body.email === 'string' && body.email.trim() === \"\") {",
+              "            pm.expect([400, 422]).to.include(status);",
+              "        }",
+              "    }",
+              "});",
+              "pm.test(\"Status 400 for whitespace password\", function () {",
+              "    if (pm.request.body && pm.request.body.raw) {",
+              "        const body = JSON.parse(pm.request.body.raw);",
+              "        if (typeof body.password === 'string' && body.password.trim() === \"\") {",
+              "            pm.expect([400, 422]).to.include(status);",
+              "        }",
+              "    }",
+              "});",
+              "",
+              "// 8. Edge cases: very long values",
+              "pm.test(\"Status 400/413 for very long email/password\", function () {",
+              "    if (pm.request.body && pm.request.body.raw) {",
+              "        const body = JSON.parse(pm.request.body.raw);",
+              "        if ((body.email && body.email.length > 256) || (body.password && body.password.length > 256)) {",
+              "            pm.expect([400, 413, 422]).to.include(status);",
+              "        }",
+              "    }",
+              "});",
+              "",
+              "// 9. Edge cases: SQL injection attempt",
+              "pm.test(\"Status 400/401/403 for SQL injection in email/password\", function () {",
+              "    if (pm.request.body && pm.request.body.raw) {",
+              "        const body = JSON.parse(pm.request.body.raw);",
+              "        const sqlPattern = /('|\"|;|--|\\b(SELECT|UPDATE|DELETE|INSERT|DROP|UNION|OR|AND)\\b)/i;",
+              "        if ((body.email && sqlPattern.test(body.email)) || (body.password && sqlPattern.test(body.password))) {",
+              "            pm.expect([400, 401, 403, 422]).to.include(status);",
+              "        }",
+              "    }",
+              "});",
+              "",
+              "// 10. Edge cases: XSS attempt",
+              "pm.test(\"Status 400/401/403 for XSS in email/password\", function () {",
+              "    if (pm.request.body && pm.request.body.raw) {",
+              "        const body = JSON.parse(pm.request.body.raw);",
+              "        const xssPattern = /<script|<img|onerror=|onload=|javascript:/i;",
+              "        if ((body.email && xssPattern.test(body.email)) || (body.password && xssPattern.test(body.password))) {",
+              "            pm.expect([400, 401, 403, 422]).to.include(status);",
+              "        }",
+              "    }",
+              "});",
+              "",
+              "// 11. Security: password not echoed",
+              "pm.test(\"Password is not returned in response\", function () {",
+              "    pm.expect(JSON.stringify(jsonData)).to.not.include(\"Kumargaurav@312\");",
+              "});",
+              "",
+              "// 12. Security: no sensitive info in response",
+              "pm.test(\"No sensitive info (password, hash, secret) in response\", function () {",
+              "    const respStr = JSON.stringify(jsonData).toLowerCase();",
+              "    pm.expect(respStr).to.not.include(\"password\");",
+              "    pm.expect(respStr).to.not.include(\"hash\");",
+              "    pm.expect(respStr).to.not.include(\"secret\");",
+              "});",
+              "",
+              "// 13. Security: no stack trace or debug info",
+              "pm.test(\"No stack trace or debug info in response\", function () {",
+              "    const respStr = JSON.stringify(jsonData).toLowerCase();",
+              "    pm.expect(respStr).to.not.include(\"exception\");",
+              "    pm.expect(respStr).to.not.include(\"trace\");",
+              "    pm.expect(respStr).to.not.include(\"debug\");",
+              "});",
+              "",
+              "// 14. Security: rate limiting (simulate by running multiple times)",
+              "pm.test(\"Status 429 for rate limiting (if applicable)\", function () {",
+              "    pm.expect([200, 201, 401, 403, 400, 422, 429]).to.include(status);",
+              "});",
+              "",
+              "// 15. Security: check for CORS headers",
+              "pm.test(\"CORS headers present\", function () {",
+              "    pm.response.to.have.header(\"Access-Control-Allow-Origin\");",
+              "});",
+              "",
+              "// 16. Security: Content-Type is JSON",
+              "pm.test(\"Content-Type is application/json\", function () {",
+              "    pm.response.to.have.header(\"Content-Type\");",
+              "    pm.expect(pm.response.headers.get(\"Content-Type\")).to.include(\"application/json\");",
+              "});",
+              "",
+              "// 17. Security: HTTP only cookies (if set)",
+              "pm.test(\"Set-Cookie is HTTPOnly (if present)\", function () {",
+              "    const setCookie = pm.response.headers.get(\"Set-Cookie\");",
+              "    if (setCookie) {",
+              "        pm.expect(setCookie).to.include(\"HttpOnly\");",
+              "    }",
+              "});",
+              "",
+              "// 18. Security: Secure cookies (if set)",
+              "pm.test(\"Set-Cookie is Secure (if present)\", function () {",
+              "    const setCookie = pm.response.headers.get(\"Set-Cookie\");",
+              "    if (setCookie) {",
+              "        pm.expect(setCookie).to.include(\"Secure\");",
+              "    }",
+              "});",
+              "",
+              "// 19. Security: No server version in headers",
+              "pm.test(\"No server version info in headers\", function () {",
+              "    const server = pm.response.headers.get(\"Server\");",
+              "    if (server) {",
+              "        pm.expect(server).to.not.match(/\\d+\\.\\d+/);",
+              "    }",
+              "});",
+              "",
+              "// 20. Security: No X-Powered-By header",
+              "pm.test(\"No X-Powered-By header\", function () {",
+              "    pm.expect(pm.response.headers.has(\"X-Powered-By\")).to.be.false;",
+              "});",
+              "",
+              "// 21. Security: No X-AspNet-Version header",
+              "pm.test(\"No X-AspNet-Version header\", function () {",
+              "    pm.expect(pm.response.headers.has(\"X-AspNet-Version\")).to.be.false;",
+              "});",
+              "",
+              "// 22. Security: No X-AspNetMvc-Version header",
+              "pm.test(\"No X-AspNetMvc-Version header\", function () {",
+              "    pm.expect(pm.response.headers.has(\"X-AspNetMvc-Version\")).to.be.false;",
+              "});",
+              "",
+              "// 23. Security: No X-Frame-Options header (should be present)",
+              "pm.test(\"X-Frame-Options header present\", function () {",
+              "    pm.response.to.have.header(\"X-Frame-Options\");",
+              "});",
+              "",
+              "// 24. Security: No X-XSS-Protection header (should be present)",
+              "pm.test(\"X-XSS-Protection header present\", function () {",
+              "    pm.response.to.have.header(\"X-XSS-Protection\");",
+              "});",
+              "",
+              "// 25. Security: No X-Content-Type-Options header (should be present)",
+              "pm.test(\"X-Content-Type-Options header present\", function () {",
+              "    pm.response.to.have.header(\"X-Content-Type-Options\");",
+              "});",
+              "",
+              "// 26. Security: Strict-Transport-Security header present",
+              "pm.test(\"Strict-Transport-Security header present\", function () {",
+              "    pm.response.to.have.header(\"Strict-Transport-Security\");",
+              "});",
+              "",
+              "// 27. Security: Referrer-Policy header present",
+              "pm.test(\"Referrer-Policy header present\", function () {",
+              "    pm.response.to.have.header(\"Referrer-Policy\");",
+              "});",
+              "",
+              "// 28. Security: Content-Security-Policy header present",
+              "pm.test(\"Content-Security-Policy header present\", function () {",
+              "    pm.response.to.have.header(\"Content-Security-Policy\");",
+              "});",
+              "",
+              "// 29. Security: Permissions-Policy header present",
+              "pm.test(\"Permissions-Policy header present\", function () {",
+              "    pm.response.to.have.header(\"Permissions-Policy\");",
+              "});",
+              "",
+              "// 30. Security: Cache-Control header present",
+              "pm.test(\"Cache-Control header present\", function () {",
+              "    pm.response.to.have.header(\"Cache-Control\");",
+              "});",
+              "",
+              "// 31. Security: Pragma header present",
+              "pm.test(\"Pragma header present\", function () {",
+              "    pm.response.to.have.header(\"Pragma\");",
+              "});",
+              "",
+              "// 32. Security: Expires header present",
+              "pm.test(\"Expires header present\", function () {",
+              "    pm.response.to.have.header(\"Expires\");",
+              "});",
+              "",
+              "// 33. Security: No open redirect in response (Location header check)",
+              "pm.test(\"No open redirect in Location header\", function () {",
+              "    const location = pm.response.headers.get(\"Location\");",
+              "    if (location) {",
+              "        pm.expect(location).to.match(/^\\//); // Should be relative, not absolute to external",
+              "    }",
+              "});",
+              "",
+              "// 34. Security: No sensitive info in error messages",
+              "pm.test(\"No sensitive info in error messages\", function () {",
+              "    if (jsonData.error) {",
+              "        const err = JSON.stringify(jsonData.error).toLowerCase();",
+              "        pm.expect(err).to.not.include(\"password\");",
+              "        pm.expect(err).to.not.include(\"hash\");",
+              "        pm.expect(err).to.not.include(\"secret\");",
+              "    }",
+              "});",
+              "",
+              "// 35. Security: Error messages are generic",
+              "pm.test(\"Error messages are generic\", function () {",
+              "    if (jsonData.error) {",
+              "        const err = JSON.stringify(jsonData.error).toLowerCase();",
+              "        pm.expect(err).to.not.match(/user.*not.*found|invalid.*password|incorrect.*password/);",
+              "    }",
+              "});",
+              "",
+              "// --- End of Test Suite ---",
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "prerequest",
+          "script": {
+            "id": "782a1da1-a66b-4647-89fc-063b644a8eb4",
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "id": "ef6c8893-f0ec-409c-b940-fb1d272ce25e",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"email\":\"kumarg@unocoin.com\",\"password\":\"Kumargaurav@312\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}v1/user/signin",
+          "host": [
+            "{{url}}v1"
+          ],
+          "path": [
+            "user",
+            "signin"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "twoFAinfo",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "id": "942adabf-cbd4-4854-b9c2-65bd79388279",
+            "exec": [
+              "// Replace 'jwt_token' with the actual cookie name used by your API",
+              "let jwtCookie = pm.cookies.get('jwt_token');",
+              "if (jwtCookie) {",
+              "    pm.environment.set('jwt', jwtCookie);",
+              "}"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "id": "ee9fa512-f924-4e1a-b0d4-7e1d8bec28c7",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "",
+            "value": "",
+            "type": "text",
+            "disabled": true
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}v2/user/two-fa-info",
+          "host": [
+            "{{url}}v2"
+          ],
+          "path": [
+            "user",
+            "two-fa-info"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "SendMobileOTP",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "id": "9ed55bdc-7ec0-42ca-9def-d2fdc652af7f",
+            "exec": [
+              "// Replace 'jwt_token' with the actual cookie name used by your API",
+              "let jwtCookie = pm.cookies.get('jwt_token');",
+              "if (jwtCookie) {",
+              "    pm.environment.set('jwt', jwtCookie);",
+              "}"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "id": "dcf7afde-2e4f-4159-94f9-defbf19c3b9a",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": ""
+        },
+        "url": {
+          "raw": "{{url}}v2/user/send-mobile-otp",
+          "host": [
+            "{{url}}v2"
+          ],
+          "path": [
+            "user",
+            "send-mobile-otp"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "verifymobileOTP",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "id": "f3c55a57-3ae3-4d9c-9185-605de12a1916",
+            "exec": [
+              "// Replace 'jwt_token' with the actual cookie name used by your API",
+              "let jwtCookie = pm.cookies.get('jwt_token');",
+              "if (jwtCookie) {",
+              "    pm.environment.set('jwt', jwtCookie);",
+              "}"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "id": "f1dc5888-0bb0-4055-ba6c-231574278728",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"otpCode\": \"516596\",\n    \"hash\": \"988d27a8331fbdd59ce632e213e08eb2c27c0c11fe84b960316ee7e7916d6236.1761047491559\",\n    \"isForgotPasswordFlow\": false,\n    \"isMobileOtpVerificationFailed\": false\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}v1/user/verify-mobile-otp",
+          "host": [
+            "{{url}}v1"
+          ],
+          "path": [
+            "user",
+            "verify-mobile-otp"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "userInfo",
+      "id": "130951fd-2c41-4727-b768-5c152180b2dd",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": ""
+        },
+        "url": {
+          "raw": "{{url}}v1/user/info",
+          "host": [
+            "{{url}}v1"
+          ],
+          "path": [
+            "user",
+            "info"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

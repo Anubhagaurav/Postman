@@ -1,0 +1,305 @@
+{
+  "info": {
+    "_postman_id": "45ad412f-6a0e-4b85-8bc2-afd34166fd43",
+    "name": "unocoin partner new",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "20192970"
+  },
+  "item": [
+    {
+      "name": "user_status",
+      "id": "d9d6ac06-0228-482d-908e-1b30d4466b5f",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "API-Key",
+            "value": "2ad43a-a30fc1-62f207-6a1da5-e22b11",
+            "type": "text"
+          },
+          {
+            "key": "Signature",
+            "value": "0c3a6b68b52ec308b31c34b26a8bea7ae34b6b465857102f5c34c4b6ebe3f860",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "mobileNumber",
+              "value": "2140223222",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}/api/partners/user/status",
+          "host": [
+            "{{WebAppUrl}}"
+          ],
+          "path": [
+            "api",
+            "partners",
+            "user",
+            "status"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "create user",
+      "id": "8d9648ac-81cd-4da9-a90f-f4c08e82b446",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "API-Key",
+            "value": "2ad43a-a30fc1-62f207-6a1da5-e22b11",
+            "type": "text"
+          },
+          {
+            "key": "Signature",
+            "value": "fb731bfb6272d30ad505c14293baa57b0cdfbe25bd03983859cbcaa2f1928417",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text",
+            "disabled": true
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "mobileNumber",
+              "value": "911233388774",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}/api/partners/create-user",
+          "host": [
+            "{{WebAppUrl}}"
+          ],
+          "path": [
+            "api",
+            "partners",
+            "create-user"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "create order",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "id": "45483c1c-c851-4d5c-a0ca-db6cc50a8de0",
+            "exec": [
+              "//POST/api/partners/deposit-request{\"crypto\":\"BTC\",\"mobileNumber\":\"9008717524\",\"fiatValue\":\"1000\",\"orderId\":\"abcdfef\",\"withdrawToBank\":\"1\",\"callback_url\":\"https://www.unocoin.com\"}"
+            ],
+            "type": "text/javascript"
+          }
+        }
+      ],
+      "id": "0b8ded5b-8d36-4721-af00-8dc040fd9d90",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "API-Key",
+            "value": "2ad43a-a30fc1-62f207-6a1da5-e22b11",
+            "type": "text"
+          },
+          {
+            "key": "Signature",
+            "value": "3134f62d6da1f084526e3b2f384c2874fee1a26d081b2282b52e7980a1fd23bb",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "crypto",
+              "value": "BTC",
+              "type": "text"
+            },
+            {
+              "key": "mobileNumber",
+              "value": "9008717524",
+              "type": "text"
+            },
+            {
+              "key": "fiatValue",
+              "value": "1000",
+              "type": "text"
+            },
+            {
+              "key": "referenceId",
+              "value": "abcdfef",
+              "type": "text"
+            },
+            {
+              "key": "withdrawToBank",
+              "value": "1",
+              "type": "text"
+            },
+            {
+              "key": "callbackUrl",
+              "value": "https://www.unocoin.com",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}/api/partners/deposit-request",
+          "host": [
+            "{{WebAppUrl}}"
+          ],
+          "path": [
+            "api",
+            "partners",
+            "deposit-request"
+          ],
+          "query": [
+            {
+              "key": "crypto",
+              "value": "BTC",
+              "disabled": true
+            },
+            {
+              "key": "mobileNumber",
+              "value": "9008717524",
+              "disabled": true
+            },
+            {
+              "key": "fiatValue",
+              "value": "1000",
+              "disabled": true
+            },
+            {
+              "key": "orderId",
+              "value": "adcbft",
+              "disabled": true
+            },
+            {
+              "key": "withdrawToBank",
+              "value": "1",
+              "disabled": true
+            },
+            {
+              "key": "callback_url",
+              "value": "https://www.unocoin.com",
+              "disabled": true
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "get deposit-request status",
+      "id": "65095b9b-4f3c-4d89-bf78-63dbf3442ed8",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "API-Key",
+            "value": "2ad43a-a30fc1-62f207-6a1da5-e22b11",
+            "type": "text"
+          },
+          {
+            "key": "Signature",
+            "value": "2a43f70b2e2f1c72e92ee0ceacf8a232345b402c5385a522aa0dc5ecd9651b6a",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "mobileNumber",
+              "value": "9008717524",
+              "type": "text"
+            },
+            {
+              "key": "referenceId",
+              "value": "abcdfef",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}/api/partners/user/deposit-request-status",
+          "host": [
+            "{{WebAppUrl}}"
+          ],
+          "path": [
+            "api",
+            "partners",
+            "user",
+            "deposit-request-status"
+          ],
+          "query": [
+            {
+              "key": "mobileNumber",
+              "value": "9008717524",
+              "disabled": true
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "deposit-transactions history",
+      "id": "97d106d8-4baa-43d0-9419-01330770ccc9",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "API-Key",
+            "value": "2ad43a-a30fc1-62f207-6a1da5-e22b11",
+            "type": "text"
+          },
+          {
+            "key": "Signature",
+            "value": "1c829d0b2c116cfa7052b83f3c48ae38c2ea40950c3a481a46859a98fff84d0e",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "mobileNumber",
+              "value": "90087175244",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}/api/partners/user/deposit-transactions",
+          "host": [
+            "{{WebAppUrl}}"
+          ],
+          "path": [
+            "api",
+            "partners",
+            "user",
+            "deposit-transactions"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

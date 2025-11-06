@@ -1,0 +1,696 @@
+{
+  "info": {
+    "_postman_id": "71c13867-6cb9-40cf-8318-4fdf2c8edf1e",
+    "name": "Lending & EarnInterest",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "20192970"
+  },
+  "item": [
+    {
+      "name": "{{url}}/api/get-transaction-history/LENDING/all/BTC",
+      "id": "cd7df78a-980b-4593-a3e0-83e3d3e6bff7",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/get-transaction-history/LENDING/all/BTC",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "get-transaction-history",
+            "LENDING",
+            "all",
+            "BTC"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{url}}/api/lending/lending-status/BTC/ETH",
+      "id": "b2fddbc0-4e9d-4c51-b69b-9a3a6dd4e4c6",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/lending/lending-status/BTC/USDT",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "lending",
+            "lending-status",
+            "BTC",
+            "USDT"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{url}}/api/lending-market",
+      "id": "55b96ac0-be36-4e6a-bdb2-714a706a7412",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/lending-market",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "lending-market"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "LendingPlaceOrder",
+      "id": "1fe3c1e4-361f-4fbe-b8f4-5b089e9081ad",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"coin\":\"USDT\",\"base_coin\":\"BTC\",\"loan_type\":\"EMI\",\"loan_amount\":\"12\",\"auto_deduct\":0,\"tnc_accepted\":true,\"payment_coin\":\"USDT\",\"repayment_date\":\"01\",\"number_of_emi\":\"3\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/lending/placeorder",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "lending",
+            "placeorder"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Lending History",
+      "id": "12758dec-eda4-4f7b-8633-2b98a8976200",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/get-transaction-history/LENDING/all/BTC",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "get-transaction-history",
+            "LENDING",
+            "all",
+            "BTC"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "EarnInterest_Placeorder",
+      "id": "9b8ef0b9-37df-43aa-ab4a-746bfdd49d36",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"coin\":\"USDT\",\"deposit_amount\":\"7\",\"interest_rate_id\":\"124\",\"number_of_days\":15,\"auto_renewal\":0}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/earnInterest/create",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "earnInterest",
+            "create"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "EarninterestHistory",
+      "id": "1b5311bb-4940-4672-a1c3-441245311f2e",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/user-transaction-history/EARN_INTEREST/USDT",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "user-transaction-history",
+            "EARN_INTEREST",
+            "USDT"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "PreCloseEarnInterest",
+      "id": "80044f61-19c3-4f47-a3c8-260429ca98d5",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": ""
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/earnInterest/preClose",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "earnInterest",
+            "preClose"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "LendingPreclose",
+      "id": "b53839f2-8ede-4f82-99d4-95671f8c2ebd",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "id",
+              "value": "1941",
+              "type": "text"
+            },
+            {
+              "key": "close_result_amount_coin",
+              "value": "BTC",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/lending/preclosure",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "lending",
+            "preclosure"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Loanaccnt",
+      "id": "0751527b-1217-4583-94c0-ee7840d3f5b7",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "id",
+              "value": "1940",
+              "type": "text"
+            },
+            {
+              "key": "amount",
+              "value": "17",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/lending/fillOrder",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "lending",
+            "fillOrder"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "LendingtoWalletTransfer",
+      "id": "3f0b8b1a-fb58-4db1-b24b-0eb43cdf2a1a",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"volume\": \"0.02736906\",\n  \"coin\": \"BTC\",\n   \"otp\":\"123456\"\n \n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/lending/wallet-to-lending",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "lending",
+            "wallet-to-lending"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "lite",
+      "id": "91bd0f52-849a-46e8-8a81-22bdc95caf1f",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/exchange/app-pairs/android/lite",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "exchange",
+            "app-pairs",
+            "android",
+            "lite"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "id": "b43f8495-76ae-4a66-a55c-be49280ec11c",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "id",
+              "value": "ASD",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/lending/transactions",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "lending",
+            "transactions"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "LendingTrscnHistory",
+      "id": "12b2b6aa-774e-45b6-be9f-5b80ca6ad71d",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/get-transaction-history/LENDING/USDT/BTC",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "get-transaction-history",
+            "LENDING",
+            "USDT",
+            "BTC"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "EarnHisotry",
+      "id": "0d41fd98-ec68-4fd0-816b-414a77900ee5",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/get-transaction-history/EARN_INTEREST/USDT",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "get-transaction-history",
+            "EARN_INTEREST",
+            "USDT"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "CalculateColateral",
+      "id": "b11f4f1c-0a99-4017-935a-6ff2b581b94e",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"coin\":\"USDT\",\"base_coin\":\"BTC\",\"loan_type\":\"EMI\",\"loan_amount\":\"20\",\"auto_deduct\":\"0\",\"repayment_date\":\"\",\"number_of_emi\":\"o\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/lending/calculate-collateral",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "lending",
+            "calculate-collateral"
+          ],
+          "query": [
+            {
+              "key": "hbvbmn",
+              "value": ",nmb,n",
+              "disabled": true
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "PrecloseDues",
+      "id": "cab45669-eb02-4faa-8d8a-bd06e566589b",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "id",
+              "value": "1894",
+              "type": "text"
+            },
+            {
+              "key": "close_result_amount_coin",
+              "value": "GTO",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/lending/preclosure-dues",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "lending",
+            "preclosure-dues"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "EARNINTERESTALLORDERS",
+      "id": "7b53883f-6e27-4fa1-98a3-6283102b4dcb",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "coin",
+              "value": "USDT",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/earnInterest/orders/all",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "earnInterest",
+            "orders",
+            "all"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "LEnding-Wallet",
+      "id": "bf20ed38-f08f-4fed-9b03-601e40b9e9af",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"volume\": \"0.02736906\",\n  \"coin\": \"BTC\",\n  \"otp\":\"123456\"\n   \n \n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/lending/lending-to-wallet",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "lending",
+            "lending-to-wallet"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

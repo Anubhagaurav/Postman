@@ -1,0 +1,129 @@
+{
+  "info": {
+    "_postman_id": "5a490ec7-4e68-4654-94f0-15d3b98a859e",
+    "name": "marketing report",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "20192970"
+  },
+  "item": [
+    {
+      "name": "coupon wise data",
+      "id": "f9fd2059-4375-494b-9512-f9c1d74ff33e",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "coupon_name",
+              "value": "test444",
+              "type": "text"
+            },
+            {
+              "key": "ga_code",
+              "value": "366167",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://e2admin.brokenenigma.com/coupon-based-report",
+          "protocol": "https",
+          "host": [
+            "e2admin",
+            "brokenenigma",
+            "com"
+          ],
+          "path": [
+            "coupon-based-report"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Checksignin",
+      "id": "d129ac9b-18fc-45b8-b088-ef3728d0223e",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": []
+        },
+        "url": {
+          "raw": "192.168.0.244:8000/api/v1/signup?mobile_number=1213264566&password=Test@123&confirm_password=Test@123&referal=qqwqq",
+          "host": [
+            "192",
+            "168",
+            "0",
+            "244"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "v1",
+            "signup"
+          ],
+          "query": [
+            {
+              "key": "mobile_number",
+              "value": "1213264566"
+            },
+            {
+              "key": "password",
+              "value": "Test@123"
+            },
+            {
+              "key": "otp",
+              "value": "123456",
+              "disabled": true
+            },
+            {
+              "key": "confirm_password",
+              "value": "Test@123"
+            },
+            {
+              "key": "referal",
+              "value": "qqwqq"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "eyJpdiI6IlwvTSs4QnhGRkZrSXFkdCs5OFR6K0F3PT0iLCJ2YWx1ZSI6IjRNdEQ4QTVNcFIyc1h3UXpMZXduaExRTHFjeEtDM3RuanpWS1lrOTBpaHM5V0RhXC9EQVwvNDZrWjdPSFBod1BEbSIsIm1hYyI6IjAxOGQ5NmU0ZWU0MzY2MTIxZDY0NTFiNmQ2MDUxMzcwMDFhMzI3MWYxNDk4NDNjMGNkOTY5OWMxZjFmYTg5NWMifQ%3D%3D",
+        "type": "string"
+      }
+    ]
+  },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "id": "b543f250-64c3-4a97-aae7-263edc4f4852",
+        "type": "text/javascript",
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "id": "a2a72787-32e8-4ff3-9a3c-6500cafea273",
+        "type": "text/javascript",
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ]
+}

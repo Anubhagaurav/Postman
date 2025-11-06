@@ -1,0 +1,282 @@
+{
+  "info": {
+    "_postman_id": "af33d429-f978-4444-bce1-bdfb781fb8ca",
+    "name": "AddAddressBook",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "20192970"
+  },
+  "item": [
+    {
+      "name": "Add",
+      "id": "321d7be4-b01b-4c83-970e-3fd9e6850136",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "nick_name",
+              "value": "testforpatient",
+              "type": "text"
+            },
+            {
+              "key": "address",
+              "value": "shadffgsfdgsfdgahsgfdag3gsfdsagdfgsda",
+              "type": "text"
+            },
+            {
+              "key": "coin",
+              "value": "BTC",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/user/add-addressbook",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "user",
+            "add-addressbook"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Remove",
+      "id": "399c76c4-d172-40b5-b0b7-dfebd7cd220d",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "id",
+              "value": "19276",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/user/remove-addressbook",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "user",
+            "remove-addressbook"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "fetchAddress",
+      "id": "3685e064-776c-4d0a-986e-1a87f5e1678b",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "coin",
+              "value": "BTC",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/user/fetch-addressbook",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "user",
+            "fetch-addressbook"
+          ],
+          "query": [
+            {
+              "key": "coin",
+              "value": null,
+              "disabled": true
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ProductServices",
+      "id": "588dbe8e-b3ba-43f0-8d77-3b9444aba486",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/org/products-services",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "org",
+            "products-services"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "PlatformSupport",
+      "id": "e3270b9d-7926-4065-95f6-d13bb74c1d61",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/unocoin/platforms",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "unocoin",
+            "platforms"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "announcementFromFile",
+      "id": "33530861-d18a-46df-ba6e-d9ddd486fecc",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/posts/announcementsfromfile",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "posts",
+            "announcementsfromfile"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "APPAnnounce",
+      "id": "d0bc156d-86d9-4a69-bd52-7bc6e867b01e",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/posts/app-announcements",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "posts",
+            "app-announcements"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Notification",
+      "id": "7719d130-3550-45b8-aa7d-cb8ccdb386f6",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"TRANSACTION\":{\"app\":false,\"email\":false,\"sms\":false},\"PROFILE\":{\"app\":false,\"email\":false,\"sms\":false},\"LOGIN\":{\"app\":false,\"email\":false,\"sms\":false}}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/user/notification",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "user",
+            "notification"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "XEConverter",
+      "id": "afdc161c-9042-484e-8612-fc9cf857ed12",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://www.xe.com/api/protected/midmarket-converter/",
+          "protocol": "https",
+          "host": [
+            "www",
+            "xe",
+            "com"
+          ],
+          "path": [
+            "api",
+            "protected",
+            "midmarket-converter",
+            ""
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

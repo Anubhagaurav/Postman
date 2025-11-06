@@ -1,0 +1,661 @@
+{
+  "info": {
+    "_postman_id": "6a465b96-30fb-4bc9-a200-0bd3fad99597",
+    "name": "ProfileInfo",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "20192970"
+  },
+  "item": [
+    {
+      "name": "SocialMedia",
+      "id": "8ab2055c-a52f-495f-bcef-357785d68f5f",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"type\":\"TWITTER\",\"platform\":\"WEB\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/user/social-media",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "user",
+            "social-media"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ChangePswd",
+      "id": "ff5528c9-584c-438a-888d-311c711d20e7",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"old_password\":\"Hello@123\",\"password\":\"Unocoin@123\",\"password_confirmation\":\"Unocoin@123\",\"otp\":\"123456\"}\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/change-password",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "change-password"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ChangeMobilenumber",
+      "id": "f88b7b96-89f1-49ca-bf74-17aaa37929e3",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"new_mobile_number\": \"\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/change-mobile-number",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "change-mobile-number"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "EmailUpdate",
+      "id": "41a6fce9-2c27-44db-9a57-0aeeb24d5beb",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"email\":\"rocky@ail.com\",\"otp\":\"123456\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/update-profile",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "update-profile"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "UpdateBank",
+      "id": "e49eaa20-691f-4dca-bb40-86b6c3848a6c",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"account_number\": \"911010043311879\",\n    \"account_number_confirmation\": \"911010043311879\",\n    \"ifsc_code\": \"UTIB0000231\",\n    \"bank\": \"sbi\",\n    \"name_as_per_bank_account\": \"KumarGaurav\",\n    \"doc_type\": \"BANK\",\n    \"action\": \"update\",\n    \"passbook_image\": \"data:image/jpeg;base64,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\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/v2/kyc/add-document",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "v2",
+            "kyc",
+            "add-document"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "fetchCity",
+      "id": "169ba75e-85e8-4665-94d3-dc28d18e6e89",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"pin_code\":\"521333\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/user/fetch-statecity",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "user",
+            "fetch-statecity"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "TerminateAllSession",
+      "id": "527510da-f2e0-496f-bc25-5ed0f09f69e6",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/user/terminate-other-sessions",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "user",
+            "terminate-other-sessions"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "LoginHistory",
+      "id": "f87078e9-556c-4fad-b6b9-02fb1e8161fc",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/login-details/100",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "login-details",
+            "100"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "BlockMyAccount",
+      "id": "b19226b8-2c0c-4163-ab5c-02e6113c0303",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/validate-user-to-block-login-app",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "validate-user-to-block-login-app"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GetUserProfile",
+      "id": "e9fc5d4b-a25e-4563-9dfe-efa0405a6a6a",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/user-details",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "user-details"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "CouponDetails",
+      "id": "d1d5b662-177d-4246-ac6d-b07f6205da6e",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/coupon-details/v2",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "coupon-details",
+            "v2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GetProfilePic",
+      "id": "23e8f3ba-a82f-4bfa-b175-4e7b08f38c2e",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/image/profile",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "image",
+            "profile"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "SecurityAnswer",
+      "id": "3693b49c-b4eb-4789-bdc4-c4f0802dbb74",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"pan_number\":\"Pjgty7456G\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/security-answers/verify",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "security-answers",
+            "verify"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ChangeMobileNumber",
+      "id": "dcc51be5-f3fc-4b13-98dd-1e086bc90782",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"new_mobile_number\":\"9162291198\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/change-mobile-number",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "change-mobile-number"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Nominee",
+      "id": "fc2975c6-3fc8-4137-b1ae-fb3be3c31f7f",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"nominee_name\": \"Rocky\",\n    \"dob\": \"2024-02-10\",\n    \"relationship\": \"SON\",\n    \"gender\": \"M\",\n    \"contact_number\": \"1234343234\",\n    \"pan_no\": \"\",\n    \"address\": \"Test!!@!\",\n    \"authorisation_accepted\": 1,\n    \"otp\":\"123456\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/user/nominee/add",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "user",
+            "nominee",
+            "add"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "INVOICE",
+      "id": "95667e63-75c2-4bd4-9e28-8344d39c5c36",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "order_id",
+              "value": "316569",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/trading/invoice",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "trading",
+            "invoice"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ResendOtp",
+      "id": "afda6742-50b7-4c85-9f2c-5522d84241f6",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"type\":8,\"mobile_number\":\"9162291198\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/otp-resend",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "otp-resend"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "OTPRequest",
+      "id": "c89abf87-9a1c-477b-90c8-a5ae9a67237b",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"type\":\"9\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/request-otp",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "request-otp"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "id": "edad380b-1557-4169-87b0-9b6f13062241",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/unocoin/enumerate",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "unocoin",
+            "enumerate"
+          ],
+          "query": [
+            {
+              "key": "coin",
+              "value": "BTC",
+              "disabled": true
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

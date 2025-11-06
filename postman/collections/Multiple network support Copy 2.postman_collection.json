@@ -1,0 +1,729 @@
+{
+  "info": {
+    "_postman_id": "20da3cc5-237a-4ae0-9c5e-a4bb6457216b",
+    "name": "Multiple network support Copy 2",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "20192970"
+  },
+  "item": [
+    {
+      "name": "V3 Wallet",
+      "id": "9ea2d88c-bdec-4199-b192-9b45a23dc565",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}api/v3/wallet",
+          "host": [
+            "{{url}}api"
+          ],
+          "path": [
+            "v3",
+            "wallet"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "V2 Wallet",
+      "id": "6f711f32-f092-4ee1-af11-0eeef4442ec0",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}api/v2/wallet",
+          "host": [
+            "{{url}}api"
+          ],
+          "path": [
+            "v2",
+            "wallet"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Wallet",
+      "id": "f951b73c-4230-4686-86f3-ae0018aeaf69",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}api/wallet",
+          "host": [
+            "{{url}}api"
+          ],
+          "path": [
+            "wallet"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get or Create Address",
+      "id": "d8320760-e2d1-45df-a9d3-e918f6f2b346",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer 8cbb8417ccc612bdffca618686ca2ab0435cadee"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "coin_type",
+              "value": "EOS",
+              "type": "text",
+              "disabled": true
+            },
+            {
+              "key": "org_id",
+              "value": "1",
+              "type": "text"
+            },
+            {
+              "key": "network_type",
+              "value": "TRX",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{url}}api/wallet/address/USDT",
+          "host": [
+            "{{url}}api"
+          ],
+          "path": [
+            "wallet",
+            "address",
+            "USDT"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get or Create Address with network type",
+      "id": "5ea599c1-c43b-4368-8df9-e9d291f89fa7",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer 8cbb8417ccc612bdffca618686ca2ab0435cadee"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "coin_type",
+              "value": "EOS",
+              "type": "text",
+              "disabled": true
+            },
+            {
+              "key": "org_id",
+              "value": "1",
+              "type": "text"
+            },
+            {
+              "key": "network_type",
+              "value": "TRX",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{url}}api/wallet/address/USDT",
+          "host": [
+            "{{url}}api"
+          ],
+          "path": [
+            "wallet",
+            "address",
+            "USDT"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{url}}api/v1/asset/assets",
+      "id": "76192842-4b2c-4e4c-8697-8c6e161f5fab",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}api/v1/asset/assets",
+          "host": [
+            "{{url}}api"
+          ],
+          "path": [
+            "v1",
+            "asset",
+            "assets"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{url}}api/trading/send",
+      "id": "1493b8fa-7e76-49b7-9cfb-e439133fda31",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "mobile_number",
+              "value": "1212212122",
+              "type": "text"
+            },
+            {
+              "key": "address",
+              "value": "2N7M6mLMRJE8Eaaow6yb9vizRkf4sW9cYPN",
+              "type": "text",
+              "disabled": true
+            },
+            {
+              "key": "coin",
+              "value": "USDT",
+              "type": "text"
+            },
+            {
+              "key": "volume",
+              "value": "3",
+              "type": "text"
+            },
+            {
+              "key": "netki_name",
+              "value": "akshata.unocoin.me",
+              "type": "text",
+              "disabled": true
+            },
+            {
+              "key": "otp",
+              "value": "222222",
+              "type": "text"
+            },
+            {
+              "key": "batch_process",
+              "value": "0",
+              "type": "text",
+              "disabled": true
+            },
+            {
+              "key": "coin_network",
+              "value": "eth",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{url}}api/trading/send",
+          "host": [
+            "{{url}}api"
+          ],
+          "path": [
+            "trading",
+            "send"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{url}}api/sub-broker/wallet",
+      "id": "e6e7a4d3-9afb-4361-9249-65a60a0b9242",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": []
+        },
+        "url": {
+          "raw": "{{url}}api/sub-broker/wallet?user_id=679",
+          "host": [
+            "{{url}}api"
+          ],
+          "path": [
+            "sub-broker",
+            "wallet"
+          ],
+          "query": [
+            {
+              "key": "user_id",
+              "value": "679"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{url}}api/exchange/unodax-fee-and-taxes/INR",
+      "id": "bdfc14e6-ea76-46bc-9c6f-8cfae23891ad",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}api/exchange/unodax-fee-and-taxes/INR",
+          "host": [
+            "{{url}}api"
+          ],
+          "path": [
+            "exchange",
+            "unodax-fee-and-taxes",
+            "INR"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{url}}api/user/fetch-addressbook?page=1",
+      "id": "7fd7b9ba-c2c6-422a-9ca1-10767f09d4f6",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "coin",
+              "value": "USDT",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{url}}api/user/fetch-addressbook?page=1",
+          "host": [
+            "{{url}}api"
+          ],
+          "path": [
+            "user",
+            "fetch-addressbook"
+          ],
+          "query": [
+            {
+              "key": "page",
+              "value": "1"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{url}}api/crypto-deposit",
+      "id": "322020d7-3577-4509-ba74-0fa1758110f0",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "channel",
+              "value": "airtm",
+              "type": "text"
+            },
+            {
+              "key": "coin",
+              "value": "USDT",
+              "type": "text"
+            },
+            {
+              "key": "payment_coin",
+              "value": "USDT",
+              "type": "text"
+            },
+            {
+              "key": "amount",
+              "value": "1",
+              "type": "text"
+            },
+            {
+              "key": "otp",
+              "value": "222222",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{url}}api/crypto-deposit",
+          "host": [
+            "{{url}}api"
+          ],
+          "path": [
+            "crypto-deposit"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{url}}api/crypto-withdraw",
+      "id": "dabceab4-44f5-4731-9459-f833c0aedf01",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "channel",
+              "value": "airtm",
+              "type": "text"
+            },
+            {
+              "key": "coin",
+              "value": "USDT",
+              "type": "text"
+            },
+            {
+              "key": "payment_coin",
+              "value": "USDT",
+              "type": "text"
+            },
+            {
+              "key": "amount",
+              "value": "1",
+              "type": "text"
+            },
+            {
+              "key": "otp",
+              "value": "222222",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{url}}api/crypto-withdraw",
+          "host": [
+            "{{url}}api"
+          ],
+          "path": [
+            "crypto-withdraw"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "coin-type",
+      "id": "b07dbb32-61e1-4b5d-8990-c9b70a0d4588",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "org-id",
+            "value": "",
+            "disabled": true
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": []
+        },
+        "url": {
+          "raw": "{{url}}api/coin-type",
+          "host": [
+            "{{url}}api"
+          ],
+          "path": [
+            "coin-type"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{url}}api/user/add-addressbook",
+      "id": "d8dd6a1b-b946-4709-bffd-0a8ee8c31c99",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "coin",
+              "value": "USDT",
+              "type": "text"
+            },
+            {
+              "key": "address",
+              "value": "dfgh3",
+              "type": "text"
+            },
+            {
+              "key": "nick_name",
+              "value": "juiop2",
+              "type": "text"
+            },
+            {
+              "key": "coin_network",
+              "value": "trx",
+              "type": "text",
+              "disabled": true
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{url}}api/user/add-addressbook",
+          "host": [
+            "{{url}}api"
+          ],
+          "path": [
+            "user",
+            "add-addressbook"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{url}}api/feature-status/deposit",
+      "id": "c7784b03-65c2-4334-a3af-e195742a599b",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}api/feature-status/deposit",
+          "host": [
+            "{{url}}api"
+          ],
+          "path": [
+            "feature-status",
+            "deposit"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{url}}api/feature-status/withdraw",
+      "id": "5c02dc80-5392-48c9-9577-42187f94bc23",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}api/feature-status/withdraw",
+          "host": [
+            "{{url}}api"
+          ],
+          "path": [
+            "feature-status",
+            "withdraw"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{url}}api/feature-status/walletall",
+      "id": "f9331e76-0871-45fc-bec9-e036e48acce3",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}api/feature-status/walletall",
+          "host": [
+            "{{url}}api"
+          ],
+          "path": [
+            "feature-status",
+            "walletall"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{url}}api/trading/transaction-fees/USDT",
+      "id": "f1734a06-7ec7-4366-a117-3b4aa285075f",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}api/trading/transaction-fees/USDT",
+          "host": [
+            "{{url}}api"
+          ],
+          "path": [
+            "trading",
+            "transaction-fees",
+            "USDT"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{url}}/api/trading/altcoin-converter/coin-switch-coin-list",
+      "id": "c9714e83-9e2c-4d24-8e95-e85140e12d30",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/api/trading/altcoin-converter/coin-switch-coin-list",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "trading",
+            "altcoin-converter",
+            "coin-switch-coin-list"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

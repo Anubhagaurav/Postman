@@ -1,0 +1,1155 @@
+{
+  "info": {
+    "_postman_id": "cac82710-265f-43d3-9769-0d67f6cabdb0",
+    "name": "SubBrokerage",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "20192970"
+  },
+  "item": [
+    {
+      "name": "{{url}}api/sub-broker/retrive?mobile_number=9108156622",
+      "id": "6f703f8c-ddd5-4760-ba5e-8ffeffd9e7b3",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "mobile_number",
+              "value": "919591607705",
+              "type": "text",
+              "disabled": true
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/sub-broker/retrive?mobile_number=2456787656",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "sub-broker",
+            "retrive"
+          ],
+          "query": [
+            {
+              "key": "mobile_number",
+              "value": "2456787656"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{url}}api/sub-broker/update - enable",
+      "id": "25e6a998-b3f7-49cf-a2fb-a5d487f0baa2",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "action",
+              "value": "Enable",
+              "type": "text"
+            },
+            {
+              "key": "broker_id",
+              "value": "1146200",
+              "type": "text"
+            },
+            {
+              "key": "otp",
+              "value": "123456",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/sub-broker/update",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "sub-broker",
+            "update"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{url}}api/sub-broker/update - disable",
+      "id": "a250ee55-731c-4b71-b630-1f67b7c151ce",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "action",
+              "value": "Disable",
+              "type": "text"
+            },
+            {
+              "key": "broker_id",
+              "value": "58356",
+              "type": "text"
+            },
+            {
+              "key": "otp",
+              "value": "123456",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/sub-broker/update",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "sub-broker",
+            "update"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{url}}api/sub-broker/get-users",
+      "id": "2d5e5192-1937-4796-b0cf-8081919a6383",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/sub-broker/get-users",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "sub-broker",
+            "get-users"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{url}}api/sub-broker/transaction fiat deposit",
+      "id": "39002c6b-23be-4c72-b709-4d0ea43ce7f3",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "type",
+              "value": "FIAT_DEPOSIT",
+              "type": "text"
+            },
+            {
+              "key": "user_id",
+              "value": "679",
+              "type": "text"
+            },
+            {
+              "key": "payment_coin",
+              "value": "INR",
+              "type": "text"
+            },
+            {
+              "key": "platform",
+              "value": "web",
+              "type": "text"
+            },
+            {
+              "key": "channel_name",
+              "value": "bank_deposit",
+              "type": "text"
+            },
+            {
+              "key": "amount",
+              "value": "1009",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{url}}api/sub-broker/transaction",
+          "host": [
+            "{{url}}api"
+          ],
+          "path": [
+            "sub-broker",
+            "transaction"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{url}}api/sub-broker/add-reference",
+      "id": "c0065074-25da-4f49-a31d-053854d38fd8",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "transaction_id",
+              "value": "151643",
+              "type": "text"
+            },
+            {
+              "key": "reference_details[0][amount]",
+              "value": "1009",
+              "type": "text"
+            },
+            {
+              "key": "user_id",
+              "value": "679",
+              "type": "text"
+            },
+            {
+              "key": "reference_details[0][reference_number]",
+              "value": "TESTING",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{url}}api/sub-broker/add-reference",
+          "host": [
+            "{{url}}api"
+          ],
+          "path": [
+            "sub-broker",
+            "add-reference"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{url}}api/sub-broker/transaction fiat withdraw",
+      "id": "9571048e-7850-4078-b547-6316b44f5f82",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "type",
+              "value": "FIAT_WITHDRAW",
+              "type": "text"
+            },
+            {
+              "key": "user_id",
+              "value": "679",
+              "type": "text"
+            },
+            {
+              "key": "payment_coin",
+              "value": "INR",
+              "type": "text"
+            },
+            {
+              "key": "platform",
+              "value": "web",
+              "type": "text"
+            },
+            {
+              "key": "channel_name",
+              "value": "bank_deposit",
+              "type": "text"
+            },
+            {
+              "key": "withdrawal_amount",
+              "value": "100",
+              "type": "text"
+            },
+            {
+              "key": "otp",
+              "value": "222222",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{url}}api/sub-broker/transaction",
+          "host": [
+            "{{url}}api"
+          ],
+          "path": [
+            "sub-broker",
+            "transaction"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{url}}api/sub-broker/transaction instant_buy",
+      "id": "9dd7c721-6341-4390-8a9b-42b2b2b9671c",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "type",
+              "value": "INSTANT_BUY",
+              "type": "text"
+            },
+            {
+              "key": "user_id",
+              "value": "679",
+              "type": "text"
+            },
+            {
+              "key": "platform",
+              "value": "web",
+              "type": "text"
+            },
+            {
+              "key": "payment_coin",
+              "value": "INR",
+              "type": "text"
+            },
+            {
+              "key": "payment_type",
+              "value": "inr_wallet",
+              "type": "text"
+            },
+            {
+              "key": "coin",
+              "value": "USDT",
+              "type": "text"
+            },
+            {
+              "key": "tax",
+              "value": "0.13",
+              "type": "text"
+            },
+            {
+              "key": "fee",
+              "value": "0.74",
+              "type": "text"
+            },
+            {
+              "key": "btc",
+              "value": "12",
+              "type": "text"
+            },
+            {
+              "key": "total_amount",
+              "value": "1061.43",
+              "type": "text"
+            },
+            {
+              "key": "exchange_rate",
+              "value": "88.38",
+              "type": "text"
+            },
+            {
+              "key": "inr",
+              "value": "1060.56",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{url}}api/sub-broker/transaction",
+          "host": [
+            "{{url}}api"
+          ],
+          "path": [
+            "sub-broker",
+            "transaction"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{url}}api/sub-broker/transaction instant_sell",
+      "id": "1bc6ae95-89ff-4920-b160-5091deed35ba",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "type",
+              "value": "INSTANT_SELL",
+              "type": "text"
+            },
+            {
+              "key": "user_id",
+              "value": "679",
+              "type": "text"
+            },
+            {
+              "key": "inr_destination",
+              "value": "inr_wallet",
+              "type": "text"
+            },
+            {
+              "key": "btc_value",
+              "value": "12.642225",
+              "type": "text"
+            },
+            {
+              "key": "inr_value",
+              "value": "1000",
+              "type": "text"
+            },
+            {
+              "key": "tax",
+              "value": "1.44",
+              "type": "text"
+            },
+            {
+              "key": "fee",
+              "value": "8",
+              "type": "text"
+            },
+            {
+              "key": "exchange_rate",
+              "value": "79.10",
+              "type": "text"
+            },
+            {
+              "key": "total_amount",
+              "value": "990.56",
+              "type": "text"
+            },
+            {
+              "key": "coin",
+              "value": "USDT",
+              "type": "text"
+            },
+            {
+              "key": "payment_coin",
+              "value": "INR",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{url}}api/sub-broker/transaction",
+          "host": [
+            "{{url}}api"
+          ],
+          "path": [
+            "sub-broker",
+            "transaction"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{url}}api/sub-broker/transaction exchange limit order",
+      "id": "c28df5da-9762-4e31-8d3e-19d9831358d2",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "user_id",
+              "value": "1146429",
+              "type": "text"
+            },
+            {
+              "key": "coin",
+              "value": "BTC",
+              "type": "text"
+            },
+            {
+              "key": "base_coin",
+              "value": "INR",
+              "type": "text"
+            },
+            {
+              "key": "order_type",
+              "value": "BID",
+              "type": "text"
+            },
+            {
+              "key": "volume",
+              "value": "0.0001",
+              "type": "text"
+            },
+            {
+              "key": "rate",
+              "value": "4021089",
+              "type": "text"
+            },
+            {
+              "key": "advance_order_type",
+              "value": "LIMIT",
+              "type": "text"
+            },
+            {
+              "key": "type",
+              "value": "EXCHANGE_ORDER",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/sub-broker/transaction",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "sub-broker",
+            "transaction"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{url}}api/sub-broker/transaction exchange market order",
+      "id": "626df247-a0a0-4fba-96eb-7ec8a8c0429a",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "user_id",
+              "value": "679",
+              "type": "text"
+            },
+            {
+              "key": "coin",
+              "value": "BTC",
+              "type": "text"
+            },
+            {
+              "key": "base_coin",
+              "value": "INR",
+              "type": "text"
+            },
+            {
+              "key": "order_type",
+              "value": "BID",
+              "type": "text"
+            },
+            {
+              "key": "volume",
+              "value": "0.01",
+              "type": "text"
+            },
+            {
+              "key": "advance_order_type",
+              "value": "MARKET",
+              "type": "text"
+            },
+            {
+              "key": "type",
+              "value": "EXCHANGE_ORDER",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{url}}api/sub-broker/transaction",
+          "host": [
+            "{{url}}api"
+          ],
+          "path": [
+            "sub-broker",
+            "transaction"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{url}}api/sub-broker/transaction exchange stop loss order",
+      "id": "87f09307-87ed-4454-8882-e6d713376af1",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "user_id",
+              "value": "679",
+              "type": "text"
+            },
+            {
+              "key": "coin",
+              "value": "BTC",
+              "type": "text"
+            },
+            {
+              "key": "base_coin",
+              "value": "INR",
+              "type": "text"
+            },
+            {
+              "key": "order_type",
+              "value": "BID",
+              "type": "text"
+            },
+            {
+              "key": "volume",
+              "value": "0.01",
+              "type": "text"
+            },
+            {
+              "key": "advance_order_type",
+              "value": "STOP_LOSS",
+              "type": "text"
+            },
+            {
+              "key": "type",
+              "value": "EXCHANGE_ORDER",
+              "type": "text"
+            },
+            {
+              "key": "trigger-price",
+              "value": "3300000",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{url}}api/sub-broker/transaction",
+          "host": [
+            "{{url}}api"
+          ],
+          "path": [
+            "sub-broker",
+            "transaction"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{url}}api/sub-broker/transaction exchange stop limit order",
+      "id": "a3ef5a37-3190-4e32-8e6c-3a54b0070edb",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "user_id",
+              "value": "679",
+              "type": "text"
+            },
+            {
+              "key": "coin",
+              "value": "BTC",
+              "type": "text"
+            },
+            {
+              "key": "base_coin",
+              "value": "INR",
+              "type": "text"
+            },
+            {
+              "key": "order_type",
+              "value": "BID",
+              "type": "text"
+            },
+            {
+              "key": "volume",
+              "value": "0.01",
+              "type": "text"
+            },
+            {
+              "key": "advance_order_type",
+              "value": "STOP_LIMIT",
+              "type": "text"
+            },
+            {
+              "key": "type",
+              "value": "EXCHANGE_ORDER",
+              "type": "text"
+            },
+            {
+              "key": "trigger-price",
+              "value": "3300000",
+              "type": "text"
+            },
+            {
+              "key": "rate",
+              "value": "100000",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{url}}api/sub-broker/transaction",
+          "host": [
+            "{{url}}api"
+          ],
+          "path": [
+            "sub-broker",
+            "transaction"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{url}}api/sub-broker/transaction exchange split order",
+      "id": "37fbb682-102f-433b-8e7a-e0ff2f129d68",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "user_id",
+              "value": "1146257",
+              "type": "text"
+            },
+            {
+              "key": "coin",
+              "value": "ETH",
+              "type": "text"
+            },
+            {
+              "key": "base_coin",
+              "value": "BTC",
+              "type": "text"
+            },
+            {
+              "key": "order_type",
+              "value": "BID",
+              "type": "text"
+            },
+            {
+              "key": "advance_order_type",
+              "value": "SPLIT",
+              "type": "text"
+            },
+            {
+              "key": "type",
+              "value": "EXCHANGE_ORDER",
+              "type": "text"
+            },
+            {
+              "key": "highest",
+              "value": "0.08000",
+              "type": "text"
+            },
+            {
+              "key": "lowest",
+              "value": "0.06000",
+              "type": "text"
+            },
+            {
+              "key": "interval",
+              "value": "3",
+              "type": "text"
+            },
+            {
+              "key": "volume",
+              "value": "100000",
+              "type": "text"
+            },
+            {
+              "key": "confirmation",
+              "value": "0",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/sub-broker/transaction",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "sub-broker",
+            "transaction"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{url}}api/sub-broker/transaction exchange ladder order",
+      "id": "dbe25a77-2adf-4206-8e5c-0ff637b83c28",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "user_id",
+              "value": "1145315",
+              "type": "text"
+            },
+            {
+              "key": "coin",
+              "value": "BTC",
+              "type": "text"
+            },
+            {
+              "key": "base_coin",
+              "value": "INR",
+              "type": "text"
+            },
+            {
+              "key": "advance_order_type",
+              "value": "LADDER",
+              "type": "text"
+            },
+            {
+              "key": "type",
+              "value": "EXCHANGE_ORDER",
+              "type": "text"
+            },
+            {
+              "key": "orders[0][order_type]",
+              "value": "BID",
+              "type": "text"
+            },
+            {
+              "key": "orders[1][order_type]",
+              "value": "ASK",
+              "type": "text"
+            },
+            {
+              "key": "orders[0][volume]",
+              "value": "0.1",
+              "type": "text"
+            },
+            {
+              "key": "orders[1][volume]",
+              "value": "0.2",
+              "type": "text"
+            },
+            {
+              "key": "orders[0][rate]",
+              "value": "2500000",
+              "type": "text"
+            },
+            {
+              "key": "orders[1][rate]",
+              "value": "4500000",
+              "type": "text"
+            },
+            {
+              "key": "orders[2][order_type]",
+              "value": "BID",
+              "type": "text"
+            },
+            {
+              "key": "orders[2][volume]",
+              "value": "0.01",
+              "type": "text"
+            },
+            {
+              "key": "orders[2][rate]",
+              "value": "3500000",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/sub-broker/transaction",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "sub-broker",
+            "transaction"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{url}}api/sub-broker/wallet",
+      "id": "6485c786-8262-4dfb-9da2-5adb17f05978",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "user_id",
+              "value": "679",
+              "type": "text",
+              "disabled": true
+            },
+            {
+              "key": "broker_id",
+              "value": "58356",
+              "type": "text",
+              "disabled": true
+            },
+            {
+              "key": "otp",
+              "value": "123456",
+              "type": "text",
+              "disabled": true
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/sub-broker/wallet?user_id=1146257",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "sub-broker",
+            "wallet"
+          ],
+          "query": [
+            {
+              "key": "user_id",
+              "value": "1146257"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{url}}api/sub-broker/transaction/exchange-cancel",
+      "id": "24ed1a6d-72d3-4161-a355-d718ff1ca12d",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "orderid",
+              "value": "53539",
+              "type": "text"
+            },
+            {
+              "key": "type",
+              "value": "EXCHANGE_CANCEL",
+              "type": "text"
+            },
+            {
+              "key": "user_id",
+              "value": "1146257",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/sub-broker/transaction",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "sub-broker",
+            "transaction"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

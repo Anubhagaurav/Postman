@@ -1,0 +1,289 @@
+{
+  "info": {
+    "_postman_id": "4db056ea-7e84-4202-be0a-d87cf906f6aa",
+    "name": "User Status",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "20192970"
+  },
+  "item": [
+    {
+      "name": "Mobile number",
+      "id": "b5ba82bb-d779-42e6-bb2a-98616d906be5",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/user-status-details?input=3245678789&type=mobileNumber",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "user-status-details"
+          ],
+          "query": [
+            {
+              "key": "input",
+              "value": "3245678789"
+            },
+            {
+              "key": "type",
+              "value": "mobileNumber"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "user id",
+      "id": "e3ed35c4-f13d-444a-b688-f9068e35dbc9",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vdW5vY29pbi5sb2NhbDo4MDAwIiwiaWF0IjoxNjc4Nzc4Mzg0LCJleHAiOjE3MTAzMTQzODQsIm5iZiI6MTY3ODc3ODM4NCwianRpIjoiNWdqeWJlWXlzTlgxZXJTdiIsInN1YiI6MTE0NjI1NywicHJ2IjoiODdlMGFmMWVmOWZkMTU4MTJmZGVjOTcxNTNhMTRlMGIwNDc1NDZhYSIsImluIjoiMTU3N2M3Yjc0ODE2NWE1MjkwYmM5MjMxNTVmZDc0OTc4ZGE4YzgwYjJhODJmYTA5MGVjZWIyYjNmNDMzODE2YiIsInBlciI6IntcInJlYWRcIjowLFwib3JkZXJcIjowLFwid2l0aGRyYXdhbFwiOjAsXCJpcFwiOm51bGwsXCJjaGVja191c2VyX3N0YXR1c1wiOjF9IiwidGkiOjExMH0.-DEq6mudk5IR1lIdz_Ih55tg6LkFv6plEfmtJmBLd7E",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/user-status-details?input=1145315,1145316&type=userId",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "user-status-details"
+          ],
+          "query": [
+            {
+              "key": "input",
+              "value": "1145315,1145316"
+            },
+            {
+              "key": "type",
+              "value": "userId"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "email",
+      "id": "4e2c54a7-8cb6-485b-aa1f-9c66cdcd390e",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vdW5vY29pbi5sb2NhbDo4MDAwIiwiaWF0IjoxNjc4Nzc4Mzg0LCJleHAiOjE3MTAzMTQzODQsIm5iZiI6MTY3ODc3ODM4NCwianRpIjoiNWdqeWJlWXlzTlgxZXJTdiIsInN1YiI6MTE0NjI1NywicHJ2IjoiODdlMGFmMWVmOWZkMTU4MTJmZGVjOTcxNTNhMTRlMGIwNDc1NDZhYSIsImluIjoiMTU3N2M3Yjc0ODE2NWE1MjkwYmM5MjMxNTVmZDc0OTc4ZGE4YzgwYjJhODJmYTA5MGVjZWIyYjNmNDMzODE2YiIsInBlciI6IntcInJlYWRcIjowLFwib3JkZXJcIjowLFwid2l0aGRyYXdhbFwiOjAsXCJpcFwiOm51bGwsXCJjaGVja191c2VyX3N0YXR1c1wiOjF9IiwidGkiOjExMH0.-DEq6mudk5IR1lIdz_Ih55tg6LkFv6plEfmtJmBLd7E",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/user-status-details?input=verified@unocoin.com&type=email",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "user-status-details"
+          ],
+          "query": [
+            {
+              "key": "input",
+              "value": "verified@unocoin.com"
+            },
+            {
+              "key": "type",
+              "value": "email"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "multiple user id",
+      "id": "8aeceace-f673-4616-91e3-42fd3e7ee523",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vdW5vY29pbi5sb2NhbDo4MDAwIiwiaWF0IjoxNjc4Nzc4Mzg0LCJleHAiOjE3MTAzMTQzODQsIm5iZiI6MTY3ODc3ODM4NCwianRpIjoiNWdqeWJlWXlzTlgxZXJTdiIsInN1YiI6MTE0NjI1NywicHJ2IjoiODdlMGFmMWVmOWZkMTU4MTJmZGVjOTcxNTNhMTRlMGIwNDc1NDZhYSIsImluIjoiMTU3N2M3Yjc0ODE2NWE1MjkwYmM5MjMxNTVmZDc0OTc4ZGE4YzgwYjJhODJmYTA5MGVjZWIyYjNmNDMzODE2YiIsInBlciI6IntcInJlYWRcIjowLFwib3JkZXJcIjowLFwid2l0aGRyYXdhbFwiOjAsXCJpcFwiOm51bGwsXCJjaGVja191c2VyX3N0YXR1c1wiOjF9IiwidGkiOjExMH0.-DEq6mudk5IR1lIdz_Ih55tg6LkFv6plEfmtJmBLd7E",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/user-status-details?input=679,1,2&type=userId",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "user-status-details"
+          ],
+          "query": [
+            {
+              "key": "input",
+              "value": "679,1,2"
+            },
+            {
+              "key": "type",
+              "value": "userId"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "multiple mobile number",
+      "id": "34a6f101-686d-467c-8a69-753d3652ff05",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vdW5vY29pbi5sb2NhbDo4MDAwIiwiaWF0IjoxNjc4Nzc4Mzg0LCJleHAiOjE3MTAzMTQzODQsIm5iZiI6MTY3ODc3ODM4NCwianRpIjoiNWdqeWJlWXlzTlgxZXJTdiIsInN1YiI6MTE0NjI1NywicHJ2IjoiODdlMGFmMWVmOWZkMTU4MTJmZGVjOTcxNTNhMTRlMGIwNDc1NDZhYSIsImluIjoiMTU3N2M3Yjc0ODE2NWE1MjkwYmM5MjMxNTVmZDc0OTc4ZGE4YzgwYjJhODJmYTA5MGVjZWIyYjNmNDMzODE2YiIsInBlciI6IntcInJlYWRcIjowLFwib3JkZXJcIjowLFwid2l0aGRyYXdhbFwiOjAsXCJpcFwiOm51bGwsXCJjaGVja191c2VyX3N0YXR1c1wiOjF9IiwidGkiOjExMH0.-DEq6mudk5IR1lIdz_Ih55tg6LkFv6plEfmtJmBLd7E",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/user-status-details?input=9591607705,9632720333&type=mobileNumber",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "user-status-details"
+          ],
+          "query": [
+            {
+              "key": "input",
+              "value": "9591607705,9632720333"
+            },
+            {
+              "key": "type",
+              "value": "mobileNumber"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "multiple email",
+      "id": "0ae8c1b5-4bcd-43de-85d3-737d3fb73425",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vdW5vY29pbi5sb2NhbDo4MDAwIiwiaWF0IjoxNjc4Nzc4Mzg0LCJleHAiOjE3MTAzMTQzODQsIm5iZiI6MTY3ODc3ODM4NCwianRpIjoiNWdqeWJlWXlzTlgxZXJTdiIsInN1YiI6MTE0NjI1NywicHJ2IjoiODdlMGFmMWVmOWZkMTU4MTJmZGVjOTcxNTNhMTRlMGIwNDc1NDZhYSIsImluIjoiMTU3N2M3Yjc0ODE2NWE1MjkwYmM5MjMxNTVmZDc0OTc4ZGE4YzgwYjJhODJmYTA5MGVjZWIyYjNmNDMzODE2YiIsInBlciI6IntcInJlYWRcIjowLFwib3JkZXJcIjowLFwid2l0aGRyYXdhbFwiOjAsXCJpcFwiOm51bGwsXCJjaGVja191c2VyX3N0YXR1c1wiOjF9IiwidGkiOjExMH0.-DEq6mudk5IR1lIdz_Ih55tg6LkFv6plEfmtJmBLd7E",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/user-status-details?input=verified@unocoin.com,shwethag@unocoin.com&type=email",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "user-status-details"
+          ],
+          "query": [
+            {
+              "key": "input",
+              "value": "verified@unocoin.com,shwethag@unocoin.com"
+            },
+            {
+              "key": "type",
+              "value": "email"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "userStatus",
+      "id": "8ae0909e-7bbd-4878-9a29-fe3428b48172",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/user/status",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "user",
+            "status"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vdW5vY29pbi5sb2NhbDo4MDAwIiwiaWF0IjoxNjc4Nzc4Mzg0LCJleHAiOjE3MTAzMTQzODQsIm5iZiI6MTY3ODc3ODM4NCwianRpIjoiNWdqeWJlWXlzTlgxZXJTdiIsInN1YiI6MTE0NjI1NywicHJ2IjoiODdlMGFmMWVmOWZkMTU4MTJmZGVjOTcxNTNhMTRlMGIwNDc1NDZhYSIsImluIjoiMTU3N2M3Yjc0ODE2NWE1MjkwYmM5MjMxNTVmZDc0OTc4ZGE4YzgwYjJhODJmYTA5MGVjZWIyYjNmNDMzODE2YiIsInBlciI6IntcInJlYWRcIjowLFwib3JkZXJcIjowLFwid2l0aGRyYXdhbFwiOjAsXCJpcFwiOm51bGwsXCJjaGVja191c2VyX3N0YXR1c1wiOjF9IiwidGkiOjExMH0.-DEq6mudk5IR1lIdz_Ih55tg6LkFv6plEfmtJmBLd7E",
+        "type": "string"
+      }
+    ]
+  },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "id": "ab70ff4f-22fa-4032-bba7-fba750c7ef32",
+        "type": "text/javascript",
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "id": "3b161759-3fca-4ac7-8436-faf9c95b6177",
+        "type": "text/javascript",
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ]
+}

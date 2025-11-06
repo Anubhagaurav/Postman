@@ -1,0 +1,262 @@
+{
+  "info": {
+    "_postman_id": "2f66d54c-1bef-400a-8d22-592f7bdde3ad",
+    "name": "value_design_voucher",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "20192970"
+  },
+  "item": [
+    {
+      "name": "get-estimate",
+      "id": "622c53c0-7895-4b27-bc44-04d4a01b712c",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "coin",
+              "value": "BTC",
+              "type": "text"
+            },
+            {
+              "key": "brand_id",
+              "value": "57",
+              "type": "text"
+            },
+            {
+              "key": "amount",
+              "value": "100",
+              "type": "text"
+            },
+            {
+              "key": "no_of_cards",
+              "value": "9",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/gift-cards/get-estimate",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "gift-cards",
+            "get-estimate"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "purchase-card",
+      "id": "b0c24458-25d6-436e-b476-c339f7dda03f",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "coin",
+              "value": "BTC",
+              "type": "text"
+            },
+            {
+              "key": "brand_id",
+              "value": "57",
+              "type": "text"
+            },
+            {
+              "key": "amount",
+              "value": "100",
+              "type": "text"
+            },
+            {
+              "key": "no_of_cards",
+              "value": "2",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/gift-cards/purchase-card",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "gift-cards",
+            "purchase-card"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getBrands",
+      "id": "ae1bffdb-0283-45f5-b98a-0dc11633b82d",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/gift-cards/get-brands",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "gift-cards",
+            "get-brands"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getStores",
+      "id": "18799c41-448b-4210-bc11-5e46c81a08be",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/gift-cards/get-stores?brand_code=UNC-PH",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "gift-cards",
+            "get-stores"
+          ],
+          "query": [
+            {
+              "key": "brand_code",
+              "value": "UNC-PH"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getCoins",
+      "id": "217bcdc0-9223-43b4-913f-c33b11d48575",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/gift-cards/get-coins",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "gift-cards",
+            "get-coins"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "get-card-details",
+      "id": "21345fba-8600-400f-b221-2691f5edae3d",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "order_id",
+              "value": "361082",
+              "type": "text"
+            },
+            {
+              "key": "",
+              "value": "371531",
+              "type": "text",
+              "disabled": true
+            },
+            {
+              "key": "",
+              "value": "361082",
+              "type": "text",
+              "disabled": true
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/gift-cards/get-card-details",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "gift-cards",
+            "get-card-details"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

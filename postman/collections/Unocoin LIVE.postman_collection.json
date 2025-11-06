@@ -1,0 +1,467 @@
+{
+  "info": {
+    "_postman_id": "6ebd71f9-0a37-46cf-966f-6f14b83c6488",
+    "name": "Unocoin LIVE",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "20192970"
+  },
+  "item": [
+    {
+      "name": "Limit order",
+      "id": "5d9eb24a-f3a6-448c-a475-be49900dcda6",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "order_type",
+              "value": "BID",
+              "type": "text"
+            },
+            {
+              "key": "rate",
+              "value": "4234516",
+              "type": "text"
+            },
+            {
+              "key": "volume",
+              "value": "0.01",
+              "type": "text"
+            },
+            {
+              "key": "base_coin",
+              "value": "INR",
+              "type": "text"
+            },
+            {
+              "key": "advance_order_type",
+              "value": "LIMIT",
+              "type": "text"
+            },
+            {
+              "key": "coin",
+              "value": "BTC",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/exchange/placeorder",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "exchange",
+            "placeorder"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "fees",
+      "id": "80a2e824-7dbe-4af0-bc6b-e59b003e98ad",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS51bm9jb2luLmNvbS9hcGkvYXBpRG9jIiwiaWF0IjoxNjY5NzgzNjg1LCJleHAiOjE3MDEzMTk2ODUsIm5iZiI6MTY2OTc4MzY4NSwianRpIjoiUmlEVmdQQ082bkk2dlljTyIsInN1YiI6MjY2MTMxLCJwcnYiOiI4N2UwYWYxZWY5ZmQxNTgxMmZkZWM5NzE1M2ExNGUwYjA0NzU0NmFhIiwiaW4iOiI2ZjA4YWYyZWNlMDU2YzcxMGFlOGJmODA3NDg2NDA3MGY4MDg5NThkNzAwNzc4M2VjZDAyNWRlMDI3NzZiZTA0IiwicGVyIjoie1wicmVhZFwiOjEsXCJvcmRlclwiOlwiMVwiLFwid2l0aGRyYXdhbFwiOlwiMFwiLFwiaXBcIjpcIlwifSIsInRpIjo0ODN9.KlEQIZGN9eZKGYnOcFeAADq9IXe6H8gbIlQPcS-Hj60",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "api.unocoin.com/api/exchange/settings/INR/USDT",
+          "host": [
+            "api",
+            "unocoin",
+            "com"
+          ],
+          "path": [
+            "api",
+            "exchange",
+            "settings",
+            "INR",
+            "USDT"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "login live",
+      "id": "99261945-836d-4e53-89de-771282455ec3",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS51bm9jb2luLmNvbS9hcGkvYXV0aC9sb2dpbiIsImlhdCI6MTY4Nzk0NzU2OCwiZXhwIjoxNjg4MDMzOTY4LCJuYmYiOjE2ODc5NDc1NjgsImp0aSI6InJHWlBKTVB1OVBuVWZRMG4iLCJzdWIiOjU4MzU2LCJwcnYiOiI4N2UwYWYxZWY5ZmQxNTgxMmZkZWM5NzE1M2ExNGUwYjA0NzU0NmFhIiwiaW4iOiIyZWM2MWViMDdmYTliODRlMzAxNDlhODIzYzFlYTk3NmE0YTIxNWNlOTViM2M0NGYwZTc0ZDE1YmRlZTY1ZGQyIn0._-NJkpBBRgEerzo3ttVI3-dAu3EpGHO1IjQQonpz97Y",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "mobile_number",
+              "value": "9108156622",
+              "type": "text"
+            },
+            {
+              "key": "password",
+              "value": "Hello@12345",
+              "type": "text"
+            },
+            {
+              "key": "otp",
+              "value": "222222",
+              "type": "text",
+              "disabled": true
+            }
+          ]
+        },
+        "url": {
+          "raw": "api.unocoin.com/api/auth/login",
+          "host": [
+            "api",
+            "unocoin",
+            "com"
+          ],
+          "path": [
+            "api",
+            "auth",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GetSBP",
+      "id": "7cc87fc6-c2d6-4fe4-a733-8648b348e2af",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS51bm9jb2luLmNvbS9hcGkvYXBpRG9jIiwiaWF0IjoxNjY5NzgzNjg1LCJleHAiOjE3MDEzMTk2ODUsIm5iZiI6MTY2OTc4MzY4NSwianRpIjoiUmlEVmdQQ082bkk2dlljTyIsInN1YiI6MjY2MTMxLCJwcnYiOiI4N2UwYWYxZWY5ZmQxNTgxMmZkZWM5NzE1M2ExNGUwYjA0NzU0NmFhIiwiaW4iOiI2ZjA4YWYyZWNlMDU2YzcxMGFlOGJmODA3NDg2NDA3MGY4MDg5NThkNzAwNzc4M2VjZDAyNWRlMDI3NzZiZTA0IiwicGVyIjoie1wicmVhZFwiOjEsXCJvcmRlclwiOlwiMVwiLFwid2l0aGRyYXdhbFwiOlwiMFwiLFwiaXBcIjpcIlwifSIsInRpIjo0ODN9.KlEQIZGN9eZKGYnOcFeAADq9IXe6H8gbIlQPcS-Hj60",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": ""
+        },
+        "url": {
+          "raw": "api.unocoin.com/api/orders/get-sbp",
+          "host": [
+            "api",
+            "unocoin",
+            "com"
+          ],
+          "path": [
+            "api",
+            "orders",
+            "get-sbp"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "UPI",
+      "id": "c3c94fc2-9c06-4ecf-93f8-145ccfb44319",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS51bm9jb2luLmNvbS9hcGkvYXV0aC9sb2dpbiIsImlhdCI6MTY3MDQ4MzEzMCwiZXhwIjoxNjcwNTY5NTMwLCJuYmYiOjE2NzA0ODMxMzAsImp0aSI6InpVWVdxUVZtOUFWZlJRN2siLCJzdWIiOjIzMzg3NjgsInBydiI6Ijg3ZTBhZjFlZjlmZDE1ODEyZmRlYzk3MTUzYTE0ZTBiMDQ3NTQ2YWEiLCJpbiI6IjBkMWU3ZDRlZTQ2NmJjN2JjZmYzZTMzMmJkNGM5YmU1NmU5OGE0MDNmZGUzZTk4NmI4YTQ0NWUxYTAzMDA5N2IifQ.XBAjIf_19LGI4f9xM5viJb7KR1hkZeXz0b8HJgRfxLE",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": []
+        },
+        "url": {
+          "raw": "api.unocoin.com/api/exchange/settings/INR/BTC",
+          "host": [
+            "api",
+            "unocoin",
+            "com"
+          ],
+          "path": [
+            "api",
+            "exchange",
+            "settings",
+            "INR",
+            "BTC"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "marketorder",
+      "id": "bbbac564-3db8-4d1a-ac13-454274aa33cb",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "advance_order_type",
+              "value": "LIMIT",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "api.unocoin.com/api/exchange/placeorder/advance",
+          "host": [
+            "api",
+            "unocoin",
+            "com"
+          ],
+          "path": [
+            "api",
+            "exchange",
+            "placeorder",
+            "advance"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "live change password",
+      "id": "3e18acf6-7979-474e-a7fd-5eec43fc33eb",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS51bm9jb2luLmNvbS9hcGkvYXBpRG9jIiwiaWF0IjoxNjg3OTQ5NTE0LCJleHAiOjE3MTk0ODU1MTQsIm5iZiI6MTY4Nzk0OTUxNCwianRpIjoidDZtbTI2NnlYUWtTTjNKMiIsInN1YiI6MjY2MTMxLCJwcnYiOiI4N2UwYWYxZWY5ZmQxNTgxMmZkZWM5NzE1M2ExNGUwYjA0NzU0NmFhIiwiaW4iOiIyZWM2MWViMDdmYTliODRlMzAxNDlhODIzYzFlYTk3NmE0YTIxNWNlOTViM2M0NGYwZTc0ZDE1YmRlZTY1ZGQyIiwicGVyIjoie1wicmVhZFwiOjEsXCJvcmRlclwiOlwiMVwiLFwid2l0aGRyYXdhbFwiOlwiMVwiLFwiaXBcIjpcIjEwNi41MS44MC4yMzhcIn0iLCJ0aSI6MTA5Nn0.WCzcQDuwHBI_pRSC1nN_m9RGs_xfFVDFO14M7LTmBsI",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "old_password",
+              "value": "Kumargaurav@312",
+              "type": "text"
+            },
+            {
+              "key": "password",
+              "value": "Hello@123456",
+              "type": "text"
+            },
+            {
+              "key": "password_confirmation",
+              "value": "Hello@123456",
+              "type": "text"
+            },
+            {
+              "key": "otp",
+              "value": "",
+              "type": "text",
+              "disabled": true
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{url}}api/change-password",
+          "host": [
+            "{{url}}api"
+          ],
+          "path": [
+            "change-password"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "API Generation",
+      "id": "4b0e1320-eca7-4b85-905b-beb47ba234e5",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "e2login",
+      "id": "1d1b4af7-e58d-4ab5-928d-a751a92b5888",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "email",
+              "value": "sumitk@unocoin.com",
+              "type": "text"
+            },
+            {
+              "key": "password",
+              "value": "sumit@2SUMIT",
+              "type": "text"
+            },
+            {
+              "key": "_token",
+              "value": "5zbg9H2I7lGILGlj2nZxns38XyXxI2rrheTUzReC",
+              "type": "text"
+            },
+            {
+              "key": "ga_code",
+              "value": "498040",
+              "type": "text",
+              "disabled": true
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://e2admin.brokenenigma.com/login",
+          "protocol": "https",
+          "host": [
+            "e2admin",
+            "brokenenigma",
+            "com"
+          ],
+          "path": [
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "id": "7f3ac39d-daf8-436c-9e88-7342bc202621",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://bsebstet.com/Instruction",
+          "protocol": "https",
+          "host": [
+            "bsebstet",
+            "com"
+          ],
+          "path": [
+            "Instruction"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "fiatdeposit",
+      "id": "6d4055d4-5306-48f8-9513-66ed44221977",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "payment_coin",
+              "value": "INR",
+              "type": "text"
+            },
+            {
+              "key": "channel_name",
+              "value": "bank_deposit",
+              "type": "text"
+            },
+            {
+              "key": "amount",
+              "value": "6000",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api.unocoin.com/api/fiat-deposit",
+          "host": [
+            "{{WebAppUrl}}api",
+            "unocoin",
+            "com"
+          ],
+          "path": [
+            "api",
+            "fiat-deposit"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS51bm9jb2luLmNvbS9hcGkvYXV0aC9sb2dpbiIsImlhdCI6MTY3MDU3NDI3NSwiZXhwIjoxNjcwNjYwNjc1LCJuYmYiOjE2NzA1NzQyNzUsImp0aSI6Ik1Tb0JmRGZRMW1yc3hWcWUiLCJzdWIiOjU4MzU2LCJwcnYiOiI4N2UwYWYxZWY5ZmQxNTgxMmZkZWM5NzE1M2ExNGUwYjA0NzU0NmFhIiwiaW4iOiIwZDFlN2Q0ZWU0NjZiYzdiY2ZmM2UzMzJiZDRjOWJlNTZlOThhNDAzZmRlM2U5ODZiOGE0NDVlMWEwMzAwOTdiIn0.riJ5dQsWFkTzxwU-Nak3z-QGfE8aGbP7D5aQ8aZuohQ",
+        "type": "string"
+      }
+    ]
+  },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "id": "43ebbfa9-04fa-4c6a-87a5-e8b7d13a2078",
+        "type": "text/javascript",
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "id": "c8f52794-51ce-4498-aee3-391fd60b5a6c",
+        "type": "text/javascript",
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ]
+}

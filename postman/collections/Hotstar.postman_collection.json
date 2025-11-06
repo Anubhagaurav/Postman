@@ -1,0 +1,680 @@
+{
+  "info": {
+    "_postman_id": "c2e9e090-03f3-40de-8743-9d768da043e7",
+    "name": "Hotstar",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "20192970"
+  },
+  "item": [
+    {
+      "name": "Genres",
+      "item": [
+        {
+          "name": "Inserting genres",
+          "id": "4f5c2689-efbd-42e6-ac8f-6bf72c28ec1a",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"name\":\"Thirller\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3900/api/genres",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3900",
+              "path": [
+                "api",
+                "genres"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get genres",
+          "id": "c552f71a-7f09-4701-b47b-93496ddc4551",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3900/api/genres",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3900",
+              "path": [
+                "api",
+                "genres"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Updating genres",
+          "id": "d4850aa6-953b-4dd6-ab33-0d45404b8df0",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"name\":\"Sci-Fi2\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3900/api/genres/61a66ba42d4c52ca10fe83cc",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3900",
+              "path": [
+                "api",
+                "genres",
+                "61a66ba42d4c52ca10fe83cc"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Deleting genres",
+          "id": "b3cf491c-42f1-403f-bb9c-7aaab12c1c78",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3900/api/genres/61a66ba42d4c52ca10fe83cc",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3900",
+              "path": [
+                "api",
+                "genres",
+                "61a66ba42d4c52ca10fe83cc"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get genres by Id",
+          "id": "a94222db-919d-457e-b157-e27e17bb459d",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3900/api/genres/61a79d852084f15b856552b3",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3900",
+              "path": [
+                "api",
+                "genres",
+                "61a79d852084f15b856552b3"
+              ]
+            }
+          },
+          "response": []
+        }
+      ],
+      "id": "11b824b7-fc66-43df-993c-e4d8587fb473"
+    },
+    {
+      "name": "Movies",
+      "item": [
+        {
+          "name": "Inserting movies",
+          "id": "8cdaffd1-cb42-49c3-a808-521c44601150",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"title\":\"Interstellar\",\r\n    \"genreId\":\"61a79d852084f15b856552b3\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3900/api/movies",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3900",
+              "path": [
+                "api",
+                "movies"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get movies",
+          "id": "436c70f7-5773-4c0a-b1c0-f6aa7a64ac89",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3900/api/movies",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3900",
+              "path": [
+                "api",
+                "movies"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Edit movie",
+          "id": "5b82b74a-8e18-447f-9aa7-69241679ee02",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"title\":\"Interstellar2\",\r\n    \"genreId\":\"61a79de12084f15b856552bd\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3900/api/movies/61a79db42084f15b856552ba",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3900",
+              "path": [
+                "api",
+                "movies",
+                "61a79db42084f15b856552ba"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Deleting movies",
+          "id": "e9a170c5-7c93-4bcb-9dbd-8b23e9175ba8",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3900/api/movies/61a79db42084f15b856552ba",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3900",
+              "path": [
+                "api",
+                "movies",
+                "61a79db42084f15b856552ba"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Movie by Id",
+          "id": "037bed5d-6d41-4646-8f96-96b7247035e7",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3900/api/movies/61a79d852084f15b856552b3",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3900",
+              "path": [
+                "api",
+                "movies",
+                "61a79d852084f15b856552b3"
+              ]
+            }
+          },
+          "response": []
+        }
+      ],
+      "id": "bc538468-9aa7-45a9-9a36-06ab99770559"
+    },
+    {
+      "name": "Tv Shows",
+      "item": [
+        {
+          "name": "Inserting Tv Show",
+          "id": "8f3554ef-f934-4408-9ead-405fbc77628d",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"title\":\"Chernobyl\",\r\n    \"genreId\":\"61a79de12084f15b856552bd\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3900/api/tvshows",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3900",
+              "path": [
+                "api",
+                "tvshows"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Tv Show",
+          "id": "91c756fb-b145-492a-a856-c1eac718f46c",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3900/api/tvshows",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3900",
+              "path": [
+                "api",
+                "tvshows"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Updating Tv Show",
+          "id": "2d84cf69-4fb9-45e5-ad9b-519e497a90c1",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"title\":\"Chernobyl3\",\r\n    \"genreId\":\"61a79de12084f15b856552bd\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3900/api/tvshows/61a7d1e670fc4db6b660f868",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3900",
+              "path": [
+                "api",
+                "tvshows",
+                "61a7d1e670fc4db6b660f868"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Deleting a Tv Show",
+          "id": "9794e25f-fb9d-415e-8504-5ae6e8c67646",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3900/api/tvshows/61a7d1e670fc4db6b660f868",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3900",
+              "path": [
+                "api",
+                "tvshows",
+                "61a7d1e670fc4db6b660f868"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Tv Show by Genres",
+          "id": "bb6af0b1-4199-4d2e-85a1-8e0622b3de91",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": ""
+            },
+            "url": {
+              "raw": "http://localhost:3900/api/tvshows/61a79d852084f15b856552b3",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3900",
+              "path": [
+                "api",
+                "tvshows",
+                "61a79d852084f15b856552b3"
+              ]
+            }
+          },
+          "response": []
+        }
+      ],
+      "id": "a771ea4e-ec7f-4cab-ae9d-0ef307e194bf"
+    },
+    {
+      "name": "Channels",
+      "item": [
+        {
+          "name": "Inserting Channel",
+          "id": "ea324d09-0f8f-4dc5-9bd4-e90a19d2996a",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"name\":\"Star Gold\",\r\n    \"genreId\":\"61a79de12084f15b856552bd\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3900/api/channels",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3900",
+              "path": [
+                "api",
+                "channels"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Channels",
+          "id": "c10604fd-9e61-41d0-a836-a1904ac05eaf",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3900/api/channels",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3900",
+              "path": [
+                "api",
+                "channels"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Updating Channel",
+          "id": "216dc68b-9556-4862-ad8f-c287d4c7ff8e",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"name\":\"Star Gold\",\r\n    \"genreId\":\"61a79de12084f15b856552bd\",\r\n    \"moviesId\":\"61a79e992084f15b856552cc\",\r\n    \"tvShowId\":\"61a7d12d70fc4db6b660f85e\"    \r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3900/api/channels/61a7e5cf4f3db30af9951ea9",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3900",
+              "path": [
+                "api",
+                "channels",
+                "61a7e5cf4f3db30af9951ea9"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Deleting a channel",
+          "id": "26a09321-d10c-42a8-8219-5b10d96c4134",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3900/api/channels/61a7e6882358bf5f8e582fee",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3900",
+              "path": [
+                "api",
+                "channels",
+                "61a7e6882358bf5f8e582fee"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get channel by id",
+          "id": "f087030b-ef2a-44bc-bc0b-a475621a0f27",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3900/api/channels/61a7e5cf4f3db30af9951ea9",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3900",
+              "path": [
+                "api",
+                "channels",
+                "61a7e5cf4f3db30af9951ea9"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get channel by genres",
+          "id": "7d248802-e081-40a9-a7b5-5524f9e9f261",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3900/api/channels/genres/61a79de12084f15b856552bd",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3900",
+              "path": [
+                "api",
+                "channels",
+                "genres",
+                "61a79de12084f15b856552bd"
+              ]
+            }
+          },
+          "response": []
+        }
+      ],
+      "id": "f5e12c0b-7ae4-4066-af78-9e35d2f64795"
+    },
+    {
+      "name": "User SignUp",
+      "item": [
+        {
+          "name": "Creating a user",
+          "id": "78eaed34-66ef-4e8c-a8ba-5d681cf424b3",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"name\":\"Akshat Patel\",\r\n    \"email\":\"19akshatpatel@gmail.com\",\r\n    \"password\":\"12345678\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3900/api/usersignup",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3900",
+              "path": [
+                "api",
+                "usersignup"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get user detail by token",
+          "id": "59583245-f614-4ceb-8883-caadcae91ddb",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "x-auth-token",
+                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MWE3ZWVlZmYzN2JkNTU0ZmI3OWE1ODMiLCJuYW1lIjoiQWtzaGF0IFBhdGVsIiwiZW1haWwiOiIxOWFrc2hhdHBhdGVsQGdtYWlsLmNvbSIsImlhdCI6MTYzODM5NTYzMX0.HfnH97IQt2Xhv6e2aUgW25SE07XVWdMM1THvauh4pPY",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:3900/api/usersignup/me",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3900",
+              "path": [
+                "api",
+                "usersignup",
+                "me"
+              ]
+            }
+          },
+          "response": []
+        }
+      ],
+      "id": "93750fab-bb93-4d01-9923-63585ac33d4a"
+    },
+    {
+      "name": "User login",
+      "item": [
+        {
+          "name": "Login",
+          "id": "f383324d-8875-4ed4-9f25-1ac2c7c3ca99",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"email\":\"19akshatpatel@gmail.com\",\r\n    \"password\":\"12345678\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3900/api/userlogin",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3900",
+              "path": [
+                "api",
+                "userlogin"
+              ]
+            }
+          },
+          "response": []
+        }
+      ],
+      "id": "1612e098-20d8-4467-bd27-e6dcfd17a6b0"
+    }
+  ]
+}

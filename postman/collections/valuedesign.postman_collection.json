@@ -1,0 +1,53 @@
+{
+  "info": {
+    "_postman_id": "58c6b2f6-0b7f-409c-8aa4-d04a8959495c",
+    "name": "valuedesign",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "20192970"
+  },
+  "item": [
+    {
+      "name": "giftCard",
+      "id": "fb11e5a4-5fc0-48f7-a877-7ffbcd475b83",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/trading/gift-cards?country=India&page=1&search",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "trading",
+            "gift-cards"
+          ],
+          "query": [
+            {
+              "key": "country",
+              "value": "India"
+            },
+            {
+              "key": "page",
+              "value": "1"
+            },
+            {
+              "key": "search",
+              "value": null
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

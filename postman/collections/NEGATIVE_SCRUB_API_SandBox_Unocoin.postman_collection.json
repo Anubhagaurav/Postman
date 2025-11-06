@@ -1,0 +1,100 @@
+{
+  "info": {
+    "_postman_id": "f2b278cf-fd6c-474b-b52d-d0c4a5245b90",
+    "name": "NEGATIVE_SCRUB_API_SandBox_Unocoin",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "20192970"
+  },
+  "item": [
+    {
+      "name": "Token",
+      "id": "0f99f53a-eed6-4b37-871c-8235df5cdafa",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "",
+            "value": "",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "username",
+              "value": "IxNegUNOCOIN",
+              "type": "default"
+            },
+            {
+              "key": "password",
+              "value": "eR$t91df6#L89vC",
+              "type": "default"
+            },
+            {
+              "key": "grant_type",
+              "value": "password",
+              "type": "default"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://negativescrubapisandbox.ixsight.com/token",
+          "protocol": "https",
+          "host": [
+            "negativescrubapisandbox",
+            "ixsight",
+            "com"
+          ],
+          "path": [
+            "token"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Main_Api",
+      "id": "dbe962bb-3589-4c64-81c9-5c101eea4a15",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "SBEb5fG_gc-90l83ai5CSZMAGOBv8R0gC_UAm9xCUPBPAQVTNF_BpiSN88Ce8bruTuIwFQ1i6fVrMQDvIlki8AQPS24v5CVocvi4cFnKYyaZVicIalxmvnUV1sZcX27lyKEiGEd7GMubdPe5DWbQ-NrtBWd4-wbIZT7asoQBBhzTC1GLgqJp8luId9fsW7e0FfRjyeMvo2ZD-IOO3a3BhBrEVaSfNRnL37XziUNiK_JlsvlbVRukbHNXR68CPuTLOYoI8tY0vWJj5RlgcWuM4O_qVNdu81MjAHtKVKMwvVCnueMrNJ9DBUfEPIG5HxHt",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\nKEY1:\"009\",  \t\t\r\nKEY2:\"RQ009\",       \t\t\r\nKEY3:\"\",\t    \t\t\r\nENTITY_FLAG:\"I\", \r\nClientID:\"4821Rv9nEr83v67\", \t\t\r\nTITLE:\"\",\r\nGENDER:\"I\",\r\nDOB:\"06-10-1944\",\r\nFIRST_NAME:\"Jitan\",\r\nMIDDLE_NAME:\"Ram\",\r\nLAST_NAME:\"Manjhi\",\r\nRES_ADD1:\"10/A CHANDRA APARTMENT\",\r\nRES_ADD2:\"LINK ROAD \",\r\nRES_ADD3:\"\",\r\nRES_LANDMARK:\"BEHIND SHREE TYRES\",\r\nRES_CITY:\"SANGLI\",\r\nRES_COUNTRY:\"INDIA\",\r\nRES_STATE:\"MAHARASHTRA\",\r\nRES_PIN:\"416415\",\r\nMOBILE_1:\"9989123122\",\r\nMOBILE_2:\"8782312112\",\r\nEMAIL_1:\"pjosi@gmail.com\",\r\nEMAIL_2:\"\",\r\nPAN:\"AHTPV9500C\",\r\nPASSPORT:\"D1929911\",\r\nPASSPORT2:\"\",\r\nGST:\"\",\r\nCIN:\"\",\r\nDIN:\"\",\r\nFILLER1:\"11\",\r\nFILLER2:\"22\",\r\nFILLER3:\"33\",\r\nFILLER4:\"44\"\r\n}\r\n"
+        },
+        "url": {
+          "raw": "https://negativescrubapisandbox.ixsight.com/api/DedupeAPI/NegativeMatchServiceAPI",
+          "protocol": "https",
+          "host": [
+            "negativescrubapisandbox",
+            "ixsight",
+            "com"
+          ],
+          "path": [
+            "api",
+            "DedupeAPI",
+            "NegativeMatchServiceAPI"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

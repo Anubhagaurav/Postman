@@ -1,0 +1,370 @@
+{
+  "info": {
+    "_postman_id": "ccce9d51-8160-481d-a45b-c308ec5bdc6c",
+    "name": "Earn & Yield",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "20192970"
+  },
+  "item": [
+    {
+      "name": "Vendors",
+      "id": "1a2b9d08-3d32-463a-9ff0-edc958e7cb8a",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/earnyield/vendor",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "earnyield",
+            "vendor"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ServicesList",
+      "id": "e11a2d4f-5bc9-4146-a3c3-670fb72a1a96",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/earnyield/services",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "earnyield",
+            "services"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GetSupportedServiceDetails",
+      "id": "b0b7a899-cf29-453a-aaae-e6ba81d81ac2",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "service_id",
+              "value": "1",
+              "type": "text"
+            },
+            {
+              "key": "vendor_id",
+              "value": "1",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/earnyield/service-info",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "earnyield",
+            "service-info"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "FetchCoinChangeBalances",
+      "id": "d9c40e2c-6b80-4851-95e3-0a7a4b445afc",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/earnyield/coinchange/balance",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "earnyield",
+            "coinchange",
+            "balance"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "DepositToCoinChange",
+      "id": "d040c3ed-d606-43d3-a7f6-db241b3cbad4",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "volume",
+              "value": "10",
+              "type": "text"
+            },
+            {
+              "key": "coin",
+              "value": "USDT",
+              "type": "text"
+            },
+            {
+              "key": "service_id",
+              "value": "1",
+              "type": "text"
+            },
+            {
+              "key": "vendor_id",
+              "value": "1",
+              "type": "text"
+            },
+            {
+              "key": "otp",
+              "value": "123456",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/earnyield/coinchange/deposit",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "earnyield",
+            "coinchange",
+            "deposit"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "WithdrawFromCoinChange",
+      "id": "c5b16288-f9fb-497b-9e73-2c42f7fa26f9",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"volume\":\"10\",\"coin\":\"USDT\",\"service_id\":\"1\",\"vendor_id\":\"1\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/earnyield/coinchange/withdraw",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "earnyield",
+            "coinchange",
+            "withdraw"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "CoinchangeTransaction",
+      "id": "9fc3f022-196a-418f-aca0-78763f794b16",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "coin",
+              "value": "usdt",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/earnyield/coinchange/transaction-history",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "earnyield",
+            "coinchange",
+            "transaction-history"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "CoinChangeCreateUser",
+      "id": "0595040d-78e8-4874-bf2b-94dbab18d137",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "service_id",
+              "value": "1",
+              "type": "text"
+            },
+            {
+              "key": "vendor_id",
+              "value": "1",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/earnyield/coinchange/create-user",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "earnyield",
+            "coinchange",
+            "create-user"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Terms&Conditions",
+      "id": "7376c0a7-4ad9-40e8-902c-62f9e14fb27b",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "vendor_id",
+              "value": "1",
+              "type": "text"
+            },
+            {
+              "key": "service_id",
+              "value": "1",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/earnyield/accept-terms",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "earnyield",
+            "accept-terms"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

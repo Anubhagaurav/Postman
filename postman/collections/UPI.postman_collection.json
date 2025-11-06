@@ -1,0 +1,470 @@
+{
+  "info": {
+    "_postman_id": "202c4aba-de63-4aa6-9998-2c1e22c4b298",
+    "name": "UPI",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "20192970"
+  },
+  "item": [
+    {
+      "name": "ADD UPI",
+      "id": "66d2bb1b-24a9-4289-8705-e4f1c1f067f3",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "vpa",
+              "value": "9162291198@sbi",
+              "type": "text"
+            },
+            {
+              "key": "alias",
+              "value": "gaurav",
+              "type": "text"
+            },
+            {
+              "key": "otp",
+              "value": "123456",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/attestr/validate-upi",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "attestr",
+            "validate-upi"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getUPI",
+      "id": "6113d759-1cdc-42c6-b45e-71cf6ee2386b",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/attestr/upi",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "attestr",
+            "upi"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "UPIOrderStatus",
+      "id": "815f25f7-099e-4a9d-a1fd-100a2658a8a5",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "order_id",
+              "value": "12345",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/get-order-status",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "get-order-status"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GEtTradeFlag",
+      "id": "7ed90fde-efeb-4cd8-9bd3-af13d23e721f",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/user/trade-flags",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "user",
+            "trade-flags"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "DeleteUPI",
+      "id": "c90b4544-7376-4df9-8982-2c2be777abe0",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "id",
+              "value": "168",
+              "type": "text"
+            },
+            {
+              "key": "otp",
+              "value": "123456",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/attestr/remove-upi",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "attestr",
+            "remove-upi"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Date-price",
+      "id": "52db5726-7615-465f-947e-f2357a076ab3",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "date",
+              "value": "2018-03-18 05:18:43",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/trades/date-price",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "trades",
+            "date-price"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ChatEnable",
+      "id": "3a078b87-67c0-4229-affa-1f129f4b7ad5",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/LiveChatBot/enable?mobile_number=6666066660&platform=web&handle=111&otp=123456",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "LiveChatBot",
+            "enable"
+          ],
+          "query": [
+            {
+              "key": "mobile_number",
+              "value": "6666066660"
+            },
+            {
+              "key": "platform",
+              "value": "web"
+            },
+            {
+              "key": "handle",
+              "value": "111"
+            },
+            {
+              "key": "otp",
+              "value": "123456"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ChatDisable",
+      "id": "57876720-c23b-4d56-957f-6dbb9735ee06",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/LiveChatBot/disable?uuid=668ba1e6ed611",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "LiveChatBot",
+            "disable"
+          ],
+          "query": [
+            {
+              "key": "uuid",
+              "value": "668ba1e6ed611"
+            },
+            {
+              "key": "platform",
+              "value": "web",
+              "disabled": true
+            },
+            {
+              "key": "handle",
+              "value": "111",
+              "disabled": true
+            },
+            {
+              "key": "otp",
+              "value": "123456",
+              "disabled": true
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "chatBot",
+      "id": "f35f259e-62d4-45eb-ac10-9b11811ed031",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/LiveChatBot/chat?uuid=668ba1e6ed611&menu_id=1",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "LiveChatBot",
+            "chat"
+          ],
+          "query": [
+            {
+              "key": "uuid",
+              "value": "668ba1e6ed611"
+            },
+            {
+              "key": "menu_id",
+              "value": "1"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "DisablePriceAlert",
+      "id": "5defc3c8-1cf9-4712-bf77-a3b6422d436c",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "coin",
+              "value": "BTC",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/disable-price-alert",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "disable-price-alert"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "CreatePriceAlert",
+      "id": "107d7311-9daa-4098-bd31-1c554a4fde1d",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "above",
+              "value": "1",
+              "type": "text"
+            },
+            {
+              "key": "below",
+              "value": "2",
+              "type": "text"
+            },
+            {
+              "key": "coin",
+              "value": "BTC",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/create-price-alert",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "create-price-alert"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GetPriceAlert",
+      "id": "7540d83d-9b85-4f12-80bf-4b4a252496c9",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/get-price-alert",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "get-price-alert"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New request",
+      "id": "b04d778c-d203-48b7-bdbe-cfcf8927b353",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    }
+  ]
+}

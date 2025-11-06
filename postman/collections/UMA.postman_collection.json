@@ -1,0 +1,205 @@
+{
+  "info": {
+    "_postman_id": "f102c788-accc-4b67-8d3e-75108a7b0f6a",
+    "name": "UMA",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "20192970"
+  },
+  "item": [
+    {
+      "name": "Register",
+      "id": "e12d9882-378d-428e-b79c-abfa6ba5cea4",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "name",
+              "value": "Pchiki",
+              "type": "text"
+            },
+            {
+              "key": "coin",
+              "value": "BTC",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/uma/register",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "uma",
+            "register"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Uma Address",
+      "id": "3473b883-787b-41ca-a34b-88973719a1c4",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "transaction_id",
+              "value": "2fcf2b65-eb81-3282-ba7d-be8d59159c96",
+              "type": "text",
+              "disabled": true
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/uma",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "uma"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "LookUp",
+      "id": "04341dcc-d4a4-42f1-819f-081aa7955d45",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/uma/lookup/$bob@uma-test.lightspark.com",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "uma",
+            "lookup",
+            "$bob@uma-test.lightspark.com"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Receive Payment",
+      "id": "a4dbb3fb-bcb5-44e0-a4c6-22e2a726a3d5",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/uma/umapayreq/cca29b91-ae03-3fa2-bbdb-2fd1a50a052a?receivingCurrencyCode=USD&amount=20",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "uma",
+            "umapayreq",
+            "cca29b91-ae03-3fa2-bbdb-2fd1a50a052a"
+          ],
+          "query": [
+            {
+              "key": "receivingCurrencyCode",
+              "value": "USD"
+            },
+            {
+              "key": "amount",
+              "value": "20"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Send Payment",
+      "id": "4b2aa73b-a45f-4f44-a388-6ba50261dae0",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "transaction_id",
+              "value": "cca29b91-ae03-3fa2-bbdb-2fd1a50a052a",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/uma/send-payment",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "uma",
+            "send-payment"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

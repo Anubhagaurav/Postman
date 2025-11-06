@@ -1,0 +1,84 @@
+{
+  "info": {
+    "_postman_id": "788e41ee-5216-46d8-8504-67d680e781f2",
+    "name": "Android",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "20192970"
+  },
+  "item": [
+    {
+      "name": "App-pairs/Lite",
+      "id": "1822f3ac-98bb-4812-b2bc-885eba649ad9",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/exchange/app-pairs/android/lite",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "exchange",
+            "app-pairs",
+            "android",
+            "lite"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "LiteWalletAll",
+      "id": "f9a8e5e0-572c-4d8d-af57-52d2324c44d8",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/feature-status/walletall",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "feature-status",
+            "walletall"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Pincode",
+      "id": "a20188a4-a0ee-4190-8ab4-9638f8bcee46",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"gender\": \"male\",\n    \"nationality\": \"indian\",\n    \"residential_status\": \"within_india\",\n    \"marital_status\": \"single\",\n    \"annual_income\": \"0-2_lakhs\",\n    \"occupation\": \"salaried\",\n    \"source_of_funds\": \"salary\",\n    \"education\": \"undergraduate\",\n    \"link_with_public_persons\": \"no\",\n    \"declaration\": [\n        \"accepted\"\n    ],\n    \"doc_type\": \"PERSONAL_DETAIL\",\n    \"employer_name\": \"it\",\n    \"designation\": \"qa\",\n    \"sector\": \"pvt_ltd\",\n    \"action\": null\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://api.postalpincode.in/postoffice/gumla",
+          "protocol": "https",
+          "host": [
+            "api",
+            "postalpincode",
+            "in"
+          ],
+          "path": [
+            "postoffice",
+            "gumla"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

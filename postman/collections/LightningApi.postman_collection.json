@@ -1,0 +1,512 @@
+{
+  "info": {
+    "_postman_id": "61ef5d0f-2ab2-4f5d-a90e-a417c4825672",
+    "name": "LightningApi",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "20192970"
+  },
+  "item": [
+    {
+      "name": "Lightning Fee",
+      "id": "4d7693d8-1e2a-4cd6-8a52-b287346bc38a",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "address",
+              "value": "lnbcrt1p59yazrpp5wemsurtwl4kgl6gqvak38rg3hd2yg3xpyw6xt57cypj939ew2nhqdqqcqzpgxqyz5vqrzjqgpss8a0wggaaqepu30kq0rgl67x2dxxa3r5lttlefd42a4ytclwzqqqqzyhjcjakyqqqqqqqqqqqqqq9qsp50yaxng2xckvudekqdknh6rpufpmxkkhxrq36j9pcqr60qh8h2p7q9qxpqysgqfu5u956xuzmd2p2hdveuda7npkspl85tf4f3v25049j22ta44qmszksxwqzsftzds9893usuc90g6cctf44j9v6mlzpqhhwt62gdl2qqmkqwv6",
+              "type": "text"
+            },
+            {
+              "key": "amount",
+              "value": "0.0005",
+              "type": "text"
+            },
+            {
+              "key": "coin",
+              "value": "BTC",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/lightning/fee",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "lightning",
+            "fee"
+          ],
+          "query": [
+            {
+              "key": "address",
+              "value": "lnbc2500u1pvjluezpp5qqqsyqcyq5rqwzqfqqqsyqcyq5rqwzqfqqqsyqcyq5rqwzqfqypqdpquwpc4curk03c9wlrswe78q4eyqc7d8d0xqzpuyk0sg5g70me25alkluzd2x62aysf2pyy8edtjeevuv4p2d5p76r4zkmneet7uvyakky2zr4cusd45tftc9c5fh0nnqpnl2jfll544esqchsrny",
+              "disabled": true
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Lightning Invoice",
+      "id": "d26e444d-7e83-4762-9455-2dce994d52e9",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "address",
+              "value": "lnbc1500n1pjfgs7wpp5x52d7uag75tx5ldg802rjmn58u2lkmfus7n45ptepj0ncukrs0rqdz9g9jxggrjv4skxarfdahzpuyljx579qyd7z0cafpqw3hjq7t0w4ezqcm0d3kx2cm5d9hkucqzysxqr23ssp55597trsgj5jg2k6k9trrtsxsjqxev998m5dcukhsr3h6z4dlmfls9qyyssqg9wgd4m4d4zjvn8xrjwtn02zx8m7hndskwtqevrdnlgyuj92fq28p7euyyg5g7v2pkkmdrv4k7at2zre4v0j9qc2zw3kt5xl67fe0agphcg0st",
+              "type": "text",
+              "disabled": true
+            },
+            {
+              "key": "address",
+              "value": "lnbcrt1p59yazrpp5wemsurtwl4kgl6gqvak38rg3hd2yg3xpyw6xt57cypj939ew2nhqdqqcqzpgxqyz5vqrzjqgpss8a0wggaaqepu30kq0rgl67x2dxxa3r5lttlefd42a4ytclwzqqqqzyhjcjakyqqqqqqqqqqqqqq9qsp50yaxng2xckvudekqdknh6rpufpmxkkhxrq36j9pcqr60qh8h2p7q9qxpqysgqfu5u956xuzmd2p2hdveuda7npkspl85tf4f3v25049j22ta44qmszksxwqzsftzds9893usuc90g6cctf44j9v6mlzpqhhwt62gdl2qqmkqwv6",
+              "type": "text"
+            },
+            {
+              "key": "coin",
+              "value": "BTC",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/lightning/invoice",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "lightning",
+            "invoice"
+          ],
+          "query": [
+            {
+              "key": "address",
+              "value": "lnbc2500u1pvjluezpp5qqqsyqcyq5rqwzqfqqqsyqcyq5rqwzqfqqqsyqcyq5rqwzqfqypqdpquwpc4curk03c9wlrswe78q4eyqc7d8d0xqzpuyk0sg5g70me25alkluzd2x62aysf2pyy8edtjeevuv4p2d5p76r4zkmneet7uvyakky2zr4cusd45tftc9c5fh0nnqpnl2jfll544esqchsrny",
+              "disabled": true
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Withdrawal api",
+      "id": "b8df25a8-f3c6-4ce0-8093-538c39083d20",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "address",
+              "value": "lnbcrt1p59yaqhpp5xh6dpt5e3tzkl97m6s5w7wfxafs4d8h9m2n4rkg6zpejex3gj2esdqqcqzpgxqyz5vqrzjqgpss8a0wggaaqepu30kq0rgl67x2dxxa3r5lttlefd42a4ytclwzqqqqzyhjcjakyqqqqqqqqqqqqqq9qsp5wnhfwy4gs3n5r0dpa30sgs4zhsjrq73e5lurk2g87d5tud7k98pq9qxpqysgqf25jwxmrwfq894zgcdtcg6205caezkht8m8jav8cys8gtudezelpk9v9gvu3v0ft4e6llkudt9lr0j4qs6pvtwy90ace3t30l8phpfsqvqqgel",
+              "type": "text",
+              "disabled": true
+            },
+            {
+              "key": "coin",
+              "value": "BTC",
+              "type": "text"
+            },
+            {
+              "key": "otp",
+              "value": "123456",
+              "type": "text"
+            },
+            {
+              "key": "volume",
+              "value": "0.08",
+              "type": "text"
+            },
+            {
+              "key": "mobile_number",
+              "value": "2423734709",
+              "type": "text"
+            },
+            {
+              "key": "network_type",
+              "value": "LIGHTNING_NETWORK",
+              "type": "text",
+              "disabled": true
+            },
+            {
+              "key": "address",
+              "value": "M6jw9JxAlWsEwCwJypKGgl3WHUmxXUac",
+              "type": "text",
+              "disabled": true
+            },
+            {
+              "key": "network_type",
+              "value": "BITGO_NETWORK",
+              "type": "text"
+            },
+            {
+              "key": "fee",
+              "value": "",
+              "type": "text",
+              "disabled": true
+            },
+            {
+              "key": "recipient_name",
+              "value": "eeee",
+              "type": "text"
+            },
+            {
+              "key": "reason_for_withdraw",
+              "value": "eeee",
+              "type": "text"
+            },
+            {
+              "key": "wallet_type",
+              "value": "other_exchange",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/trading/send",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "trading",
+            "send"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Lightning Channel api",
+      "id": "fa7f4929-bde5-4e09-be64-1e5d119d8e91",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/crypto-withdraw/channels/BTC",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "crypto-withdraw",
+            "channels",
+            "BTC"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "id": "f754373b-d988-4bab-a2c7-8bc36f288f26",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "order_type",
+              "value": "ASK",
+              "type": "text",
+              "disabled": true
+            },
+            {
+              "key": "coin",
+              "value": "FUN",
+              "type": "text",
+              "disabled": true
+            },
+            {
+              "key": "base_coin",
+              "value": "INR",
+              "type": "text",
+              "disabled": true
+            },
+            {
+              "key": "advance_order_type",
+              "value": "LIMIT",
+              "type": "text",
+              "disabled": true
+            },
+            {
+              "key": "orderid",
+              "value": "94787",
+              "type": "text",
+              "disabled": true
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/exchange/orders/details/92684",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "exchange",
+            "orders",
+            "details",
+            "92684"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "CreatePriceAlert",
+      "id": "0862d2f2-f2d6-420e-9bfc-41557c266118",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"amount\":\"100\",\"category_type\":\"Prepaid\",\"connection_number\":\"9931266838\",\"id\":49}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/wallet/make-recharge",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "wallet",
+            "make-recharge"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "githublogin",
+      "id": "215d99ec-fd51-46ca-8b4d-d51c6046ab44",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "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   ",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "X-GitHub-Api-Version",
+            "value": "2022-11-28",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "https://api.github.com/octocat",
+          "protocol": "https",
+          "host": [
+            "api",
+            "github",
+            "com"
+          ],
+          "path": [
+            "octocat"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "github2",
+      "id": "ef6a264c-b60f-48a2-a0a8-f87ec68f0606",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/vnd.github+json",
+            "type": "text"
+          },
+          {
+            "key": "X-GitHub-Api-Version",
+            "value": "2022-11-28",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "https://api.github.com/applications/{{token}}/token",
+          "protocol": "https",
+          "host": [
+            "api",
+            "github",
+            "com"
+          ],
+          "path": [
+            "applications",
+            "{{token}}",
+            "token"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://api.github.com/app",
+      "id": "dd34bb66-33cc-4d43-92b5-38236d6afb6d",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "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   ",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/vnd.github+json",
+            "type": "text"
+          },
+          {
+            "key": "X-GitHub-Api-Version",
+            "value": "2022-11-28",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "https://api.github.com/app",
+          "protocol": "https",
+          "host": [
+            "api",
+            "github",
+            "com"
+          ],
+          "path": [
+            "app"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "id": "d8f2080a-fc64-4372-819a-860a925f90ad",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ],
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{token}}",
+        "type": "string"
+      }
+    ]
+  },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "id": "1d841540-a4d9-4445-b8a7-eb329cca6ae4",
+        "type": "text/javascript",
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "id": "e4290547-fa2c-4d48-b306-33d2e8805472",
+        "type": "text/javascript",
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ]
+}

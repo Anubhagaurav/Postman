@@ -1,0 +1,58 @@
+{
+  "info": {
+    "_postman_id": "b8cea74a-c45d-4801-a992-db01cb26d99c",
+    "name": "BinanceChat",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "20192970"
+  },
+  "item": [
+    {
+      "name": "login",
+      "id": "465ec22e-867c-47aa-9167-be1686059d91",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-powered-by",
+            "value": "Next.js",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "mobile_number",
+              "value": "1222212222",
+              "type": "text"
+            },
+            {
+              "key": "password",
+              "value": "Unocoin@123",
+              "type": "text"
+            },
+            {
+              "key": "otp",
+              "value": "123456",
+              "type": "text",
+              "disabled": true
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://binance-chat.brokenenigma.com/login",
+          "protocol": "https",
+          "host": [
+            "binance-chat",
+            "brokenenigma",
+            "com"
+          ],
+          "path": [
+            "login"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

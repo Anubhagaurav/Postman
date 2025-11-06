@@ -1,0 +1,448 @@
+{
+  "info": {
+    "_postman_id": "e99a576d-13ef-4dc5-a2f4-c9a67d64695a",
+    "name": "sub_broker",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "20192970"
+  },
+  "item": [
+    {
+      "name": "{{url}}api/sub-broker/transaction exchange split order",
+      "id": "f8ffca14-47e3-4a8f-8c61-782a197b60a2",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "user_id",
+              "value": "679",
+              "type": "text"
+            },
+            {
+              "key": "coin",
+              "value": "BTC",
+              "type": "text"
+            },
+            {
+              "key": "base_coin",
+              "value": "INR",
+              "type": "text"
+            },
+            {
+              "key": "order_type",
+              "value": "BID",
+              "type": "text"
+            },
+            {
+              "key": "advance_order_type",
+              "value": "SPLIT",
+              "type": "text"
+            },
+            {
+              "key": "type",
+              "value": "EXCHANGE_ORDER",
+              "type": "text"
+            },
+            {
+              "key": "highest",
+              "value": "450000",
+              "type": "text"
+            },
+            {
+              "key": "lowest",
+              "value": "150000",
+              "type": "text"
+            },
+            {
+              "key": "interval",
+              "value": "4",
+              "type": "text"
+            },
+            {
+              "key": "volume",
+              "value": "0.4",
+              "type": "text"
+            },
+            {
+              "key": "confirmation",
+              "value": "0",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/auth/recovery",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "auth",
+            "recovery"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{url}}api/sub-broker/update - enable",
+      "id": "fd9af313-51d8-468e-a6ea-7ae486c8ba26",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "action",
+              "value": "Enable",
+              "type": "text"
+            },
+            {
+              "key": "broker_id",
+              "value": "58356",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/sub-broker/update",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "sub-broker",
+            "update"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{url}}api/sub-broker/get-users",
+      "id": "2e15c462-a412-4797-928d-b1d1a1b2d5bf",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": []
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/sub-broker/get-users",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "sub-broker",
+            "get-users"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{url}}api/sub-broker/retrive?mobile_number=9108156622",
+      "id": "cf223564-b772-47fc-b853-a1e525c1654d",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "mobile_number",
+              "value": "919591607705",
+              "type": "text",
+              "disabled": true
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/sub-broker/retrive?mobile_number=2456787656",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "sub-broker",
+            "retrive"
+          ],
+          "query": [
+            {
+              "key": "mobile_number",
+              "value": "2456787656"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{url}}api/sub-broker/wallet",
+      "id": "94a7f54e-6fd1-4eef-a876-c96df12ded9e",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "user_id",
+              "value": "1145315",
+              "type": "text",
+              "disabled": true
+            },
+            {
+              "key": "broker_id",
+              "value": "1146200",
+              "type": "text",
+              "disabled": true
+            },
+            {
+              "key": "otp",
+              "value": "123456",
+              "type": "text",
+              "disabled": true
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/sub-broker/wallet?user_id=1146448",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "sub-broker",
+            "wallet"
+          ],
+          "query": [
+            {
+              "key": "user_id",
+              "value": "1146448"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "{{url}}api/sub-broker/transaction/exchange-cancel",
+      "id": "596356f9-a106-4052-89af-5033306b6146",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "orderid",
+              "value": "53490",
+              "type": "text"
+            },
+            {
+              "key": "type",
+              "value": "EXCHANGE_CANCEL",
+              "type": "text"
+            },
+            {
+              "key": "user_id",
+              "value": "1145315",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/sub-broker/transaction",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "sub-broker",
+            "transaction"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://api.payoutfintech.in/v1/payouts",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "id": "88233075-e769-4516-a702-cde7214c53d7",
+            "exec": [
+              "{",
+              "",
+              "    \"requestId\":\"pfin202008260002\",",
+              "",
+              "    \"beneficiaryName\":\"Demo Company\",",
+              "",
+              "    \"accountNo\":\"900900900900\",",
+              "",
+              "    \"ifscCode\":\"UTIB0002951\",",
+              "",
+              "    \"amount\":5000,",
+              "",
+              "    \"mode\":\"IMPS\",",
+              "",
+              "    \"purpose\":\"Payout\"",
+              "",
+              "}",
+              "",
+              ""
+            ],
+            "type": "text/javascript"
+          }
+        }
+      ],
+      "id": "ceff0f07-d540-4d5f-8455-28d10d3576e5",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": []
+        },
+        "url": {
+          "raw": "https://api.payoutfintech.in/v1/payouts",
+          "protocol": "https",
+          "host": [
+            "api",
+            "payoutfintech",
+            "in"
+          ],
+          "path": [
+            "v1",
+            "payouts"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Tether",
+      "id": "20aef44d-41fa-486b-bdb2-546cb3c668d5",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "module",
+              "value": "account",
+              "type": "text"
+            },
+            {
+              "key": "action",
+              "value": "balance",
+              "type": "text"
+            },
+            {
+              "key": "address",
+              "value": "0x41ade1Cd005741Bd093b4dF7391Fdd8347Dc42eE",
+              "type": "text"
+            },
+            {
+              "key": "tag",
+              "value": "latest",
+              "type": "text"
+            },
+            {
+              "key": "apikey",
+              "value": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://api.etherscan.io/api",
+          "protocol": "https",
+          "host": [
+            "api",
+            "etherscan",
+            "io"
+          ],
+          "path": [
+            "api"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "info": {
+    "_postman_id": "0d18e0fd-22ec-46b2-b3c3-e32264fb1e13",
+    "name": "cryptodomain Copy",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "20192970"
+  },
+  "item": [
+    {
+      "name": "cryptodomain",
+      "id": "e3f8e5d3-6963-4d84-8db6-5453227c0c7f",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"crypto_domain\":\"roshan.cryptodomain.wallet\",\"coin\":\"BTC\",\"volume\":\"0.0095\",\"amount\":\"99750.95\",\"fee\":\"0.0005\",\"recipient_name\":\"testst\",\"reason_for_withdraw\":\"tesdtryuu\",\"wallet_type\":\"unocoin\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/trading/send",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "trading",
+            "send"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

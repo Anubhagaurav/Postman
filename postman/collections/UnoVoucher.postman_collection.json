@@ -1,0 +1,376 @@
+{
+  "info": {
+    "_postman_id": "75113728-9bb0-4573-bf1e-ab82db02586f",
+    "name": "UnoVoucher",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "20192970"
+  },
+  "item": [
+    {
+      "name": "Buyvoucher",
+      "id": "13ee65a1-d8ab-4ed7-807c-71a18405032f",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vbG9jYWxob3N0OjgwMDAvYXBpL2F1dGgvbG9naW4iLCJpYXQiOjE1MzEyMDQxMTIsImV4cCI6MTUzMTIxNDkxMiwibmJmIjoxNTMxMjA0MTEyLCJqdGkiOiI1NDQ4WFBkeGhOVzJleUoxIiwic3ViIjoxNDEsImluIjoiYmY0NmRmNjEyMDUzNjRkZjNhNzg0Y2E5ZDNjZTk1ZjY5OTYzOTBiOWZjZGU1ZDgyYTc3M2MyMDA1YTlhZGNlYSJ9.kB4m7Gm5ZO74cRbkdw6p-ZK51iGW5393VcZj5J0nvdo",
+            "disabled": true
+          },
+          {
+            "key": "X-android-wallet-version",
+            "value": "172",
+            "disabled": true
+          },
+          {
+            "key": "X-ios-wallet-version",
+            "value": "6221",
+            "disabled": true
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "requested_amount",
+              "value": "50000",
+              "type": "text"
+            },
+            {
+              "key": "coin",
+              "value": "USDT",
+              "type": "text"
+            },
+            {
+              "key": "type",
+              "value": "PURCHASE",
+              "type": "text"
+            },
+            {
+              "key": "otp",
+              "value": "123456",
+              "type": "text",
+              "disabled": true
+            },
+            {
+              "key": "coin",
+              "value": "USDT",
+              "type": "text",
+              "disabled": true
+            },
+            {
+              "key": "address",
+              "value": "iKUpVOJ57bbl6UFd6UYlyALEYl18WKZ1",
+              "type": "text",
+              "disabled": true
+            },
+            {
+              "key": "coin",
+              "value": "ZEC",
+              "type": "text",
+              "disabled": true
+            },
+            {
+              "key": "recipient_name",
+              "value": "testing",
+              "type": "text",
+              "disabled": true
+            },
+            {
+              "key": "reason_for_withdraw",
+              "value": "test for the patience",
+              "type": "text",
+              "disabled": true
+            },
+            {
+              "key": "wallet_type",
+              "value": "other_exchange",
+              "type": "text",
+              "disabled": true
+            },
+            {
+              "key": "batch_process",
+              "value": "1",
+              "type": "text",
+              "disabled": true
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/unocoin-vouchers/get-estimate",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "unocoin-vouchers",
+            "get-estimate"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ReedeemVoucher",
+      "id": "25e947fc-8e85-4d41-8583-3c4cf346e87e",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "requested_amount",
+              "value": "420.9",
+              "type": "text"
+            },
+            {
+              "key": "coin",
+              "value": "BTC",
+              "type": "text"
+            },
+            {
+              "key": "type",
+              "value": "REDEEM",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/unocoin-vouchers/get-estimate",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "unocoin-vouchers",
+            "get-estimate"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Fetch Voucher Info API",
+      "id": "1d147f93-d81b-4b59-807a-74f344cc98bd",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "requested_amount",
+              "value": "2000",
+              "type": "text",
+              "disabled": true
+            },
+            {
+              "key": "coin",
+              "value": "BTC",
+              "type": "text",
+              "disabled": true
+            },
+            {
+              "key": "type",
+              "value": "REDEEM",
+              "type": "text",
+              "disabled": true
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/unocoin-vouchers/voucher-info",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "unocoin-vouchers",
+            "voucher-info"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "externalUnoVoucher",
+      "id": "5490be0f-dc0f-41d2-ad67-4b26614e8acf",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"card_number\": \"0899000389646530\",\n  \"card_pin\": \"922036\"\n}\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/unocoin-vouchers/voucher-info",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "unocoin-vouchers",
+            "voucher-info"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Purchase Unocoin Voucher API",
+      "id": "7bb02c4e-0f32-46a7-9405-950145f6ffb8",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"requested_amount\": 1000,\n  \"coin\": \"BTC\"\n}\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/unocoin-vouchers/purchase",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "unocoin-vouchers",
+            "purchase"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Reload Unocoin Voucher API",
+      "id": "5ec39daa-1814-477b-9233-7b9d04670ec9",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"card_number\": \"0899000389702401\",\n  \"card_pin\": \"775369\",\n  \"requested_amount\": 1700,\n  \"coin\": \"BTC\"\n}\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/unocoin-vouchers/reload",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "unocoin-vouchers",
+            "reload"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Redeem Unocoin Voucher API",
+      "id": "4e29a67a-80ba-4436-b951-074ca4e32643",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"card_number\": \"0899000389658742\",\n  \"card_pin\": \"\",\n  \"requested_amount\": 400,\n  \"coin\": \"BTC\"\n}\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/unocoin-vouchers/redeem",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "unocoin-vouchers",
+            "redeem"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

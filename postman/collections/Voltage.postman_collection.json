@@ -1,0 +1,493 @@
+{
+  "info": {
+    "_postman_id": "a7ee50e5-76dc-4d2d-b1b8-576fd511dd5a",
+    "name": "Voltage",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "20192970"
+  },
+  "item": [
+    {
+      "name": "Get Info",
+      "id": "e09c29d5-c7fc-4354-b995-c6ef552f789e",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Grpc-Metadata-macaroon",
+            "value": "{{MACAROON}}",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{endpoint}}v1/getinfo",
+          "host": [
+            "{{endpoint}}v1"
+          ],
+          "path": [
+            "getinfo"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Graph Info",
+      "id": "ff2fe8f4-5ef1-47ed-bffb-46c333b378dd",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Grpc-Metadata-macaroon",
+            "value": "{{MACAROON}}",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{endpoint}}v1/graph/info",
+          "host": [
+            "{{endpoint}}v1"
+          ],
+          "path": [
+            "graph",
+            "info"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Channel Balance",
+      "id": "f2838cab-3b2b-437c-8b0e-24b622a4dc8e",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Grpc-Metadata-macaroon",
+            "value": "{{MACAROON}}",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{endpoint}}v1/balance/channels",
+          "host": [
+            "{{endpoint}}v1"
+          ],
+          "path": [
+            "balance",
+            "channels"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Blockchain Balance",
+      "id": "71f75128-261e-4a0d-aded-5af175c40df5",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Grpc-Metadata-macaroon",
+            "value": "{{MACAROON}}",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{endpoint}}v1/balance/blockchain",
+          "host": [
+            "{{endpoint}}v1"
+          ],
+          "path": [
+            "balance",
+            "blockchain"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Create Invoice",
+      "id": "ac299fb6-dbc5-45f7-9737-8c1e0b25fba9",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Grpc-Metadata-macaroon",
+            "value": "{{MACAROON}}",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"value\":4500,\n    \"memo\":\"This is test Transaction from postman\",\n    \"expiry\": 1000 // for expiry\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{endpoint}}v1/invoices",
+          "host": [
+            "{{endpoint}}v1"
+          ],
+          "path": [
+            "invoices"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Decode Invoice",
+      "id": "bd5bebd3-62f3-4de6-b72d-2a073522b661",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Grpc-Metadata-macaroon",
+            "value": "{{MACAROON}}",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{endpoint}}v1/payreq/lntbs25u1pnczy38pp5g3wk03teyp839q3gm8q9qtdngss54ch6643wjc9e6js2hxxu6mlqdpu235xjueqd9ejqar9wd6zq4rjv9h8xctrw35k7m3qveex7mfqwphhxardv9hqcqzzsxqzlgsp52h6my8fhrg9pqs7ra3eyxhqv2ddrj6see59mx5yc3m4wjpwpdyfs9qxpqysgqelyx878ngc4zgskxu6uf6h6h8eew6hp2ulh27xh8nurjnse8w7z53xk3e6444vm680lvrzwcs0pmh0l0tx9x649lr0myk2lgy6fyaqspndk62k",
+          "host": [
+            "{{endpoint}}v1"
+          ],
+          "path": [
+            "payreq",
+            "lntbs25u1pnczy38pp5g3wk03teyp839q3gm8q9qtdngss54ch6643wjc9e6js2hxxu6mlqdpu235xjueqd9ejqar9wd6zq4rjv9h8xctrw35k7m3qveex7mfqwphhxardv9hqcqzzsxqzlgsp52h6my8fhrg9pqs7ra3eyxhqv2ddrj6see59mx5yc3m4wjpwpdyfs9qxpqysgqelyx878ngc4zgskxu6uf6h6h8eew6hp2ulh27xh8nurjnse8w7z53xk3e6444vm680lvrzwcs0pmh0l0tx9x649lr0myk2lgy6fyaqspndk62k"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Fee Estimation",
+      "id": "9a70227e-fad6-49ed-b9fb-a051aa093bcd",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Grpc-Metadata-macaroon",
+            "value": "{{MACAROON}}",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"amt_sat\":2500,\n    \"payment_request\":\"lntbs25u1pnczy38pp5g3wk03teyp839q3gm8q9qtdngss54ch6643wjc9e6js2hxxu6mlqdpu235xjueqd9ejqar9wd6zq4rjv9h8xctrw35k7m3qveex7mfqwphhxardv9hqcqzzsxqzlgsp52h6my8fhrg9pqs7ra3eyxhqv2ddrj6see59mx5yc3m4wjpwpdyfs9qxpqysgqelyx878ngc4zgskxu6uf6h6h8eew6hp2ulh27xh8nurjnse8w7z53xk3e6444vm680lvrzwcs0pmh0l0tx9x649lr0myk2lgy6fyaqspndk62k\",\n    \"timeout\": 1000\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{endpoint}}v2/router/route/estimatefee",
+          "host": [
+            "{{endpoint}}v2"
+          ],
+          "path": [
+            "router",
+            "route",
+            "estimatefee"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "List Invoices",
+      "id": "11c2dc81-fce7-4c35-bca7-af8b029b17c2",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Grpc-Metadata-macaroon",
+            "value": "{{MACAROON}}",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{endpoint}}v1/invoices",
+          "host": [
+            "{{endpoint}}v1"
+          ],
+          "path": [
+            "invoices"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Invoice Detail",
+      "id": "6fcd3cec-51f5-49d4-9c26-01bb31fcde8c",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Grpc-Metadata-macaroon",
+            "value": "{{MACAROON}}",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{endpoint}}v1/invoice/c0ade610de78e73e54f6b49f28d7ebdefdfe64372bb1e81c83ba6bd59cf08b67",
+          "host": [
+            "{{endpoint}}v1"
+          ],
+          "path": [
+            "invoice",
+            "c0ade610de78e73e54f6b49f28d7ebdefdfe64372bb1e81c83ba6bd59cf08b67"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Send Crypto",
+      "id": "b18d4927-fc33-449e-b432-234cbe5794ec",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Grpc-Metadata-macaroon",
+            "value": "{{MACAROON}}",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"payment_request\":\"lntbs205u1pnh2tx8pp5z7nrmrytwq6rnaz9t03aa0k3tr6amsp2m23a7avn5d5frasa4spqdqqcqzznxqr8qlsp57upr69ssdu3jydkxjfm8p9kjmq00j8j58q97wht2cnfp0a26t68s9qxpqysgqjn0wxc606t06jwuve6pl58rravdd8q0x4ppet0jnjq09a8ac67zpvslnj9asnkwh80tqsnred3xt6s63tfqzdk3d46q0nqwhyqqze4sqjv9zg6\",\n    \"amt\":100000\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{endpoint}}v1/channels/transactions",
+          "host": [
+            "{{endpoint}}v1"
+          ],
+          "path": [
+            "channels",
+            "transactions"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "History",
+      "id": "151cfe05-ba43-48fd-aaf2-967528a8702f",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Grpc-Metadata-macaroon",
+            "value": "{{MACAROON}}",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{endpoint}}v1/graph/routes/032ae843e4d7d177f151d021ac8044b0636ec72b1ce3ffcde5c04748db2517ab03/20500",
+          "host": [
+            "{{endpoint}}v1"
+          ],
+          "path": [
+            "graph",
+            "routes",
+            "032ae843e4d7d177f151d021ac8044b0636ec72b1ce3ffcde5c04748db2517ab03",
+            "20500"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Payment Details",
+      "id": "99618d91-cf6b-4f5f-a96d-579c026229a4",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Grpc-Metadata-macaroon",
+            "value": "{{MACAROON}}",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{endpoint}}v1/payments",
+          "host": [
+            "{{endpoint}}v1"
+          ],
+          "path": [
+            "payments"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "lightsparkInvoice",
+      "id": "3363a418-56ab-4ae5-b95c-a473b758c08b",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "yJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vMTkyLjE2OC4wLjEwNDo4MDAwL2FwaS9hdXRoL2xvZ2luIiwiaWF0IjoxNzQ4ODU1MTU2LCJleHAiOjE4MDAxNzQ4ODU1MTU2LCJuYmYiOjE3NDg4NTUxNTYsImp0aSI6InhtRDRZYWhMYW5CZ3FoRm0iLCJzdWIiOiIyNjYxMzEiLCJwcnYiOiI4N2UwYWYxZWY5ZmQxNTgxMmZkZWM5NzE1M2ExNGUwYjA0NzU0NmFhIiwiaW4iOiJhYjQyNDVlMmJlMTRhMDM1ZDU5NDhkYWViOWFkOWYzOTQ4YjYzN2NjOGNkMGYzNzMyMmVlNTgzNjk3NTk5YzY3In0.MMlDuMKPE2Xf1VZynqLy7XxEvphJcDUW9H7WRPFEmjg",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "amount",
+              "value": "0.00000008",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://192.168.0.104:8000/api/lightning/ext-invoice",
+          "protocol": "http",
+          "host": [
+            "192",
+            "168",
+            "0",
+            "104"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "lightning",
+            "ext-invoice"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "light",
+      "id": "39dd2c23-5c8c-4335-b979-810986699336",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache",
+            "name": "cache-control",
+            "type": "text"
+          },
+          {
+            "key": "Postman-Token",
+            "value": "<calculated when request is sent>",
+            "name": "postman-token",
+            "type": "text"
+          },
+          {
+            "key": "Content-Length",
+            "value": "0",
+            "name": "content-length",
+            "type": "text"
+          },
+          {
+            "key": "Host",
+            "value": "<calculated when request is sent>",
+            "name": "host",
+            "type": "text"
+          },
+          {
+            "key": "User-Agent",
+            "value": "PostmanRuntime/7.39.1",
+            "name": "user-agent",
+            "type": "text"
+          },
+          {
+            "key": "Accept",
+            "value": "*/*",
+            "name": "accept",
+            "type": "text"
+          },
+          {
+            "key": "Accept-Encoding",
+            "value": "gzip, deflate, br",
+            "name": "accept-encoding",
+            "type": "text"
+          },
+          {
+            "key": "Connection",
+            "value": "keep-alive",
+            "name": "connection",
+            "type": "text"
+          },
+          {
+            "key": "",
+            "value": "",
+            "type": "text",
+            "disabled": true
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "mobile_number",
+              "value": "1222212222",
+              "type": "text"
+            },
+            {
+              "key": "password",
+              "value": "Unocoin@123",
+              "type": "text"
+            },
+            {
+              "key": "otp",
+              "value": "123456",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://192.168.0.104:8000/api/auth/login",
+          "protocol": "http",
+          "host": [
+            "192",
+            "168",
+            "0",
+            "104"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "auth",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New request",
+      "id": "161823ac-e5a5-4b2f-8453-17eaf40cb090",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    }
+  ]
+}

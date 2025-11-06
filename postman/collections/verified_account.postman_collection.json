@@ -1,0 +1,983 @@
+{
+  "info": {
+    "_postman_id": "de05ab56-0047-4861-ac41-e8e0388b4c23",
+    "name": "verified_account",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "20192970"
+  },
+  "item": [
+    {
+      "name": "Login",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "id": "7a25186f-153b-4006-9ce0-2513f1a448f5",
+            "exec": [
+              "var jsonData = JSON.parse(responseBody);",
+              "postman.setEnvironmentVariable(\"token\", jsonData.token);"
+            ],
+            "type": "text/javascript"
+          }
+        }
+      ],
+      "id": "3c1e2acf-344e-4d6c-a8a1-4331c259df59",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "mobile_number",
+              "value": "abcde@gmail.com",
+              "type": "text"
+            },
+            {
+              "key": "password",
+              "value": "Unocoin@123",
+              "type": "text"
+            },
+            {
+              "key": "otp",
+              "value": "123456",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/auth/login",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "auth",
+            "login"
+          ],
+          "query": [
+            {
+              "key": "mobile_number",
+              "value": "abcde@gmail.com",
+              "disabled": true
+            },
+            {
+              "key": "password",
+              "value": "Unocoin@123",
+              "disabled": true
+            },
+            {
+              "key": "otp",
+              "value": "123456",
+              "disabled": true
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Bidorder",
+      "id": "b27a8d6e-8595-44ed-b415-b05197dd1894",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "advance_order_type",
+              "value": "LIMIT",
+              "type": "text"
+            },
+            {
+              "key": "base_coin",
+              "value": "INR",
+              "type": "text"
+            },
+            {
+              "key": "coin",
+              "value": "BTC",
+              "type": "text"
+            },
+            {
+              "key": "rate",
+              "value": "4137499",
+              "type": "text"
+            },
+            {
+              "key": "volume",
+              "value": "0.002",
+              "type": "text"
+            },
+            {
+              "key": "order_type",
+              "value": "BID",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/exchange/placeorder/advance",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "exchange",
+            "placeorder",
+            "advance"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "upi",
+      "id": "32b0b632-b3fa-4229-96db-3de60dfdba8e",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS51bm9jb2luLmNvbS9hcGkvYXV0aC9sb2dpbiIsImlhdCI6MTY2OTE4NTIzNywiZXhwIjoxNjY5MjcxNjM3LCJuYmYiOjE2NjkxODUyMzcsImp0aSI6IjRBMXhzVjJoaDBISm8xNnIiLCJzdWIiOjI2NjEzMSwicHJ2IjoiODdlMGFmMWVmOWZkMTU4MTJmZGVjOTcxNTNhMTRlMGIwNDc1NDZhYSIsImluIjoiNmYwOGFmMmVjZTA1NmM3MTBhZThiZjgwNzQ4NjQwNzBmODA4OTU4ZDcwMDc3ODNlY2QwMjVkZTAyNzc2YmUwNCJ9.Pqvt5IK3WrmD37D-ovqgInIsFmxtb4rviFhy9rCWmrE",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": []
+        },
+        "url": {
+          "raw": "api.unocoin.com/api/exchange/settings/INR/SHIB",
+          "host": [
+            "api",
+            "unocoin",
+            "com"
+          ],
+          "path": [
+            "api",
+            "exchange",
+            "settings",
+            "INR",
+            "SHIB"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "upi",
+      "id": "a103398c-4c49-44ff-a5d5-60dd4ce80af3",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "platform",
+              "value": "web",
+              "type": "text"
+            },
+            {
+              "key": "payment_coin",
+              "value": "INR",
+              "type": "text"
+            },
+            {
+              "key": "channel_name",
+              "value": "PAYSHARP_UPI",
+              "type": "text"
+            },
+            {
+              "key": "amount",
+              "value": "200",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/fiat-deposit",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "fiat-deposit"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New 2",
+      "id": "a43c4a1b-ddbd-4b79-af06-6313d8b7fcb9",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "advance_order_type",
+              "value": "MARKET",
+              "type": "text"
+            },
+            {
+              "key": "base_coin",
+              "value": "INR",
+              "type": "text"
+            },
+            {
+              "key": "coin",
+              "value": "ENS",
+              "type": "text"
+            },
+            {
+              "key": "order_type",
+              "value": "BID",
+              "type": "text"
+            },
+            {
+              "key": "volume",
+              "value": "122",
+              "type": "text",
+              "disabled": true
+            },
+            {
+              "key": "unit",
+              "value": "volume",
+              "type": "text"
+            },
+            {
+              "key": "isSubBroker",
+              "value": "true",
+              "type": "text"
+            },
+            {
+              "key": "type",
+              "value": "EXCHANGE_ORDER",
+              "type": "text"
+            },
+            {
+              "key": "user_id",
+              "value": "58356",
+              "type": "text"
+            },
+            {
+              "key": "total_amount",
+              "value": "1000",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "api.unocoin.com/api/api/sub-broker/transaction",
+          "host": [
+            "api",
+            "unocoin",
+            "com"
+          ],
+          "path": [
+            "api",
+            "api",
+            "sub-broker",
+            "transaction"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "id": "515bf23b-9c57-441b-af46-40643273740f",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": []
+        },
+        "url": {
+          "raw": "api.unocoin.com/api/user-details",
+          "host": [
+            "api",
+            "unocoin",
+            "com"
+          ],
+          "path": [
+            "api",
+            "user-details"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "API Token Generation",
+      "id": "7d35c44b-1d62-47d4-a8f6-11cb7ab5b010",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "api_key",
+              "value": "1146257628b3f7b26972",
+              "type": "text"
+            },
+            {
+              "key": "enable_withdrawal",
+              "value": "0",
+              "type": "text"
+            },
+            {
+              "key": "ips",
+              "value": "",
+              "type": "text"
+            },
+            {
+              "key": "order_placing",
+              "value": "0",
+              "type": "text"
+            },
+            {
+              "key": "token_name",
+              "value": "new8",
+              "type": "text"
+            },
+            {
+              "key": "otp",
+              "value": "123456",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}/api/apiDoc",
+          "host": [
+            "{{WebAppUrl}}"
+          ],
+          "path": [
+            "api",
+            "apiDoc"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "nominee",
+      "id": "88d81a4b-ca11-43c1-a274-805f44f21672",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "address",
+              "value": "dsdssdds",
+              "type": "text"
+            },
+            {
+              "key": "authorisation_accepted",
+              "value": "1",
+              "type": "text"
+            },
+            {
+              "key": "contact_number",
+              "value": "9923233456",
+              "type": "text"
+            },
+            {
+              "key": "dob",
+              "value": "2018-06-06",
+              "type": "text"
+            },
+            {
+              "key": "gender",
+              "value": "M",
+              "type": "text"
+            },
+            {
+              "key": "nominee_name",
+              "value": "testing",
+              "type": "text"
+            },
+            {
+              "key": "pan_no",
+              "value": "BSERT5678G",
+              "type": "text"
+            },
+            {
+              "key": "relationship",
+              "value": "SON",
+              "type": "text"
+            },
+            {
+              "key": "otp",
+              "value": "123456",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/user/nominee/add",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "user",
+            "nominee",
+            "add"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "change password",
+      "id": "677f77c4-9ed7-46d1-b416-9dbcdd29b6cf",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "old_password",
+              "value": "Unocoin@123",
+              "type": "text"
+            },
+            {
+              "key": "password",
+              "value": "Unocoin@321",
+              "type": "text"
+            },
+            {
+              "key": "password_confirmation",
+              "value": "Unocoin@321",
+              "type": "text"
+            },
+            {
+              "key": "otp",
+              "value": "",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/change-password",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "change-password"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ForgotPassword",
+      "id": "c0eedbda-3400-4f9b-b2f3-a7c48fea68f9",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "mobile_number",
+              "value": "9162291198",
+              "type": "text"
+            },
+            {
+              "key": "otp",
+              "value": "",
+              "type": "text",
+              "disabled": true
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/auth/recovery",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "auth",
+            "recovery"
+          ],
+          "query": [
+            {
+              "key": "mobile_number",
+              "value": "2213211314",
+              "disabled": true
+            },
+            {
+              "key": "otp",
+              "value": null,
+              "disabled": true
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Lending Replinish",
+      "id": "2b7b2df9-c1e8-4276-81f8-adca05b439cf",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "coin",
+              "value": "BTC",
+              "type": "text"
+            },
+            {
+              "key": "volume",
+              "value": "0.31620836",
+              "type": "text"
+            },
+            {
+              "key": "otp",
+              "value": "123456",
+              "type": "text",
+              "disabled": true
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/lending/lending-to-wallet",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "lending",
+            "lending-to-wallet"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Lending_Unreplinish",
+      "id": "2af8d054-5da6-4901-a4f2-ab436f5688f2",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "coin",
+              "value": "BTC",
+              "type": "text"
+            },
+            {
+              "key": "volume",
+              "value": "0.00286723",
+              "type": "text"
+            },
+            {
+              "key": "otp",
+              "value": "123456",
+              "type": "text",
+              "disabled": true
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/lending/wallet-to-lending",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "lending",
+            "wallet-to-lending"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Airtmdeposit",
+      "id": "01283878-2e71-4baa-aaad-568e0a4278b7",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "amount",
+              "value": "10",
+              "type": "text"
+            },
+            {
+              "key": "channel",
+              "value": "airtm",
+              "type": "text"
+            },
+            {
+              "key": "coin",
+              "value": "USDT",
+              "type": "text"
+            },
+            {
+              "key": "payment_coin",
+              "value": "USDT",
+              "type": "text"
+            },
+            {
+              "key": "otp",
+              "value": "123456",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/crypto-deposit",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "crypto-deposit"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Airtm_withdraw",
+      "id": "24d7a2b2-9610-4cb5-bd47-a5737da199ec",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "amount",
+              "value": "10",
+              "type": "text"
+            },
+            {
+              "key": "channel",
+              "value": "airtm",
+              "type": "text"
+            },
+            {
+              "key": "coin",
+              "value": "USDT",
+              "type": "text"
+            },
+            {
+              "key": "payment_coin",
+              "value": "USDT",
+              "type": "text"
+            },
+            {
+              "key": "otp",
+              "value": "123456",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/crypto-withdraw",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "crypto-withdraw"
+          ],
+          "query": [
+            {
+              "key": "amount",
+              "value": "10",
+              "disabled": true
+            },
+            {
+              "key": "channel",
+              "value": "airtm",
+              "disabled": true
+            },
+            {
+              "key": "coin",
+              "value": "USDT",
+              "disabled": true
+            },
+            {
+              "key": "payment_coin",
+              "value": "USDT",
+              "disabled": true
+            },
+            {
+              "key": "otp",
+              "value": null,
+              "disabled": true
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Enable-2fa",
+      "id": "31014001-be41-41c3-9a28-166a3786fb3e",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "secret",
+              "value": "715681",
+              "type": "text"
+            },
+            {
+              "key": "otp",
+              "value": "123456",
+              "type": "text",
+              "disabled": true
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/enable-2fa",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "enable-2fa"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "coinchange",
+      "id": "9839282b-ead6-4b04-9a22-e04b25002280",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{WebAppUrl}}api/earnyield/vendor",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "earnyield",
+            "vendor"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "demo",
+      "id": "f92adf89-519b-4b54-a545-3b6f2eba29b6",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Vendor",
+      "id": "e6f41fd4-7c59-473d-b9f5-acf51fd0fa62",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"sdk\":[2,1]}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{WebAppUrl}}api/v2/kyc/vendor-detail",
+          "host": [
+            "{{WebAppUrl}}api"
+          ],
+          "path": [
+            "v2",
+            "kyc",
+            "vendor-detail"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "id": "b0afd56d-21b3-44c7-b8f3-2ff1ac9768d0",
+        "type": "text/javascript",
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "id": "380394fd-2a09-48fe-aedd-a0208594c47f",
+        "type": "text/javascript",
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "id": "a689517c-099f-4b33-8072-7357e0731730",
+      "key": "WebAppUrl",
+      "value": "https://e2api.brokenenigma.com/\n",
+      "type": "string"
+    }
+  ]
+}

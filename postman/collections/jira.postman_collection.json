@@ -1,0 +1,89 @@
+{
+  "info": {
+    "_postman_id": "8274f81f-a698-43c9-a936-3727c423b32b",
+    "name": "jira",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "20192970"
+  },
+  "item": [
+    {
+      "name": "createissue",
+      "id": "04158a6c-34a8-4080-a575-033bf85b83c9",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "X-Atlassian-Capability",
+            "value": "COMPANY_MANAGED_BOARD--other",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"fields\": {\n        \"project\": {\n            \"key\": \"UNO\"\n        },\n        \"summary\": \"Login Authentication Issues Across Unocoin Environments\",\n        \"description\": \"h2. Description\\n\\nUsers are experiencing authentication issues when attempting to log in to both the main Unocoin platform (www.unocoin.com) and the beta environment (beta.brokenenigma.com).\\n\\nh2. Steps to Reproduce\\n# Navigate to either:\\n## Production: https://www.unocoin.com/\\n## Beta: https://beta.brokenenigma.com/in/home?type=login\\n# Click on the Login button\\n# Enter valid credentials\\n# Click on the login button\\n# Observe the authentication process\\n\\nh2. Expected Behavior\\n* User should be successfully authenticated\\n* For production: Should navigate to the user dashboard\\n* For beta: Should show 'Dashboard | Unocoin' as page title\\n* URL should properly reflect authenticated state\\n\\nh2. Actual Behavior\\n* Login process timing out after 15-20 seconds\\n* Authentication state not being maintained\\n* Page navigation issues after login attempt\\n\\nh2. Environment\\n* Test Environments:\\n** Production: www.unocoin.com\\n** Beta: beta.brokenenigma.com\\n* Browser: Playwright-powered automated tests\\n* OS: macOS\\n* Test Files: \\n** e2e/unocoin-login.spec.ts\\n** tests/Uno.spec.js\\n\\nh2. Technical Details\\n* Network timeout occurs after 15 seconds on login button click\\n* URL pattern matching for login/signin/auth endpoints failing\\n* Page title verification issues in beta environment\\n\\nh2. Additional Information\\n* Frequency: Consistently reproducible in automated tests\\n* Impact: High - Blocks user access and automated test execution\\n* Test Branch: kyc\\n* Repository: PLAYWRIGHTAUTOMATION\\n\\nh2. Suggested Investigation Points\\n* Network request timeouts\\n* Authentication token handling\\n* URL redirection logic\\n* Page load completion events\",\n        \"issuetype\": {\n            \"name\": \"Bug\"\n        },\n        \"priority\": {\n            \"name\": \"High\"\n        },\n        \"labels\": [\"login\", \"authentication\", \"regression\", \"automation\", \"kyc\", \"beta-environment\"]\n    }\n}\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}rest/api/2/issue/",
+          "host": [
+            "{{url}}rest"
+          ],
+          "path": [
+            "api",
+            "2",
+            "issue",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "id": "59839c41-f7e0-4919-80fa-ed24b5ebf5bc",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://6906345cee3d0d14c1353135.mockapi.io/api/v1/futures/app-pairs ",
+          "protocol": "https",
+          "host": [
+            "6906345cee3d0d14c1353135",
+            "mockapi",
+            "io"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "futures",
+            "app-pairs "
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
